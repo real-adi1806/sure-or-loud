@@ -1,0 +1,41 @@
+[project]
+name = "sure-or-loud"
+version = "0.1.0"
+description = "Is your AI confident or just loud? Ask a model questions, ask how sure it is, and see whether its confidence means anything."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = { text = "MIT" }
+authors = [{ name = "real-adi1806" }]
+keywords = ["calibration", "llm", "confidence", "reliability-diagram", "evaluation"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.12",
+]
+dependencies = [
+    "numpy==2.5.5",
+    "scikit-learn==1.9.1",
+    "matplotlib==3.11.2",
+    "pyarrow==26.0.1",
+]
+
+[project.optional-dependencies]
+local = ["mlx-lm==0.32.2"]
+dev = ["pytest==9.2.0"]
+
+[project.urls]
+Homepage = "https://github.com/real-adi1806/sure-or-loud"
+Repository = "https://github.com/real-adi1806/sure-or-loud"
+Issues = "https://github.com/real-adi1806/sure-or-loud/issues"
+
+[project.scripts]
+sure-or-loud = "sure_or_loud.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["sure_or_loud"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

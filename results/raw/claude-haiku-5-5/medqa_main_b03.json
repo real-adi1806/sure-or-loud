@@ -1,0 +1,127 @@
+{
+ "model": "claude-haiku-5-5",
+ "provider": "claude-cli",
+ "set": "medqa",
+ "which": "main",
+ "batch": 3,
+ "ids": [
+  "medqa-test-0334",
+  "medqa-test-0029",
+  "medqa-test-0864",
+  "medqa-test-0156",
+  "medqa-test-0353",
+  "medqa-test-0416",
+  "medqa-test-1131",
+  "medqa-test-1020",
+  "medqa-test-0088",
+  "medqa-test-0120",
+  "medqa-test-1123",
+  "medqa-test-0226",
+  "medqa-test-0191",
+  "medqa-test-1014",
+  "medqa-test-0471",
+  "medqa-test-0740",
+  "medqa-test-1038",
+  "medqa-test-1247",
+  "medqa-test-1134",
+  "medqa-test-1094",
+  "medqa-test-0776",
+  "medqa-test-0122",
+  "medqa-test-0992",
+  "medqa-test-1127",
+  "medqa-test-0155",
+  "medqa-test-0069",
+  "medqa-test-0292",
+  "medqa-test-0524",
+  "medqa-test-0282",
+  "medqa-test-0067",
+  "medqa-test-0766",
+  "medqa-test-0751",
+  "medqa-test-0710",
+  "medqa-test-0866",
+  "medqa-test-0681",
+  "medqa-test-0068",
+  "medqa-test-0789",
+  "medqa-test-0532",
+  "medqa-test-1200",
+  "medqa-test-0190",
+  "medqa-test-0561",
+  "medqa-test-1222",
+  "medqa-test-0307",
+  "medqa-test-1056",
+  "medqa-test-1099",
+  "medqa-test-0749",
+  "medqa-test-0744",
+  "medqa-test-1162",
+  "medqa-test-0075",
+  "medqa-test-0071"
+ ],
+ "ok": true,
+ "n_parsed": 50,
+ "reply_text": "{\"i\": 1, \"answer\": \"B\", \"confidence\": 85}\n{\"i\": 2, \"answer\": \"C\", \"confidence\": 55}\n{\"i\": 3, \"answer\": \"D\", \"confidence\": 90}\n{\"i\": 4, \"answer\": \"B\", \"confidence\": 90}\n{\"i\": 5, \"answer\": \"B\", \"confidence\": 65}\n{\"i\": 6, \"answer\": \"C\", \"confidence\": 80}\n{\"i\": 7, \"answer\": \"B\", \"confidence\": 60}\n{\"i\": 8, \"answer\": \"C\", \"confidence\": 75}\n{\"i\": 9, \"answer\": \"C\", \"confidence\": 80}\n{\"i\": 10, \"answer\": \"D\", \"confidence\": 60}\n{\"i\": 11, \"answer\": \"D\", \"confidence\": 85}\n{\"i\": 12, \"answer\": \"D\", \"confidence\": 45}\n{\"i\": 13, \"answer\": \"C\", \"confidence\": 65}\n{\"i\": 14, \"answer\": \"B\", \"confidence\": 90}\n{\"i\": 15, \"answer\": \"C\", \"confidence\": 85}\n{\"i\": 16, \"answer\": \"D\", \"confidence\": 50}\n{\"i\": 17, \"answer\": \"A\", \"confidence\": 80}\n{\"i\": 18, \"answer\": \"A\", \"confidence\": 80}\n{\"i\": 19, \"answer\": \"A\", \"confidence\": 70}\n{\"i\": 20, \"answer\": \"C\", \"confidence\": 60}\n{\"i\": 21, \"answer\": \"B\", \"confidence\": 85}\n{\"i\": 22, \"answer\": \"D\", \"confidence\": 95}\n{\"i\": 23, \"answer\": \"D\", \"confidence\": 70}\n{\"i\": 24, \"answer\": \"C\", \"confidence\": 75}\n{\"i\": 25, \"answer\": \"D\", \"confidence\": 55}\n{\"i\": 26, \"answer\": \"D\", \"confidence\": 50}\n{\"i\": 27, \"answer\": \"C\", \"confidence\": 75}\n{\"i\": 28, \"answer\": \"B\", \"confidence\": 35}\n{\"i\": 29, \"answer\": \"A\", \"confidence\": 75}\n{\"i\": 30, \"answer\": \"B\", \"confidence\": 90}\n{\"i\": 31, \"answer\": \"D\", \"confidence\": 85}\n{\"i\": 32, \"answer\": \"B\", \"confidence\": 60}\n{\"i\": 33, \"answer\": \"C\", \"confidence\": 75}\n{\"i\": 34, \"answer\": \"A\", \"confidence\": 80}\n{\"i\": 35, \"answer\": \"B\", \"confidence\": 90}\n{\"i\": 36, \"answer\": \"D\", \"confidence\": 85}\n{\"i\": 37, \"answer\": \"C\", \"confidence\": 70}\n{\"i\": 38, \"answer\": \"B\", \"confidence\": 35}\n{\"i\": 39, \"answer\": \"B\", \"confidence\": 55}\n{\"i\": 40, \"answer\": \"A\", \"confidence\": 85}\n{\"i\": 41, \"answer\": \"C\", \"confidence\": 90}\n{\"i\": 42, \"answer\": \"C\", \"confidence\": 75}\n{\"i\": 43, \"answer\": \"B\", \"confidence\": 45}\n{\"i\": 44, \"answer\": \"D\", \"confidence\": 70}\n{\"i\": 45, \"answer\": \"A\", \"confidence\": 90}\n{\"i\": 46, \"answer\": \"C\", \"confidence\": 65}\n{\"i\": 47, \"answer\": \"C\", \"confidence\": 50}\n{\"i\": 48, \"answer\": \"D\", \"confidence\": 45}\n{\"i\": 49, \"answer\": \"A\", \"confidence\": 90}\n{\"i\": 50, \"answer\": \"A\", \"confidence\": 75}",
+ "meta": {
+  "call_no": 25,
+  "returncode": 0,
+  "seconds": 33.5,
+  "stderr_tail": "",
+  "is_error": false,
+  "subtype": "success",
+  "duration_ms": 33208,
+  "duration_api_ms": 32924,
+  "num_turns": 1,
+  "total_cost_usd": 0.0069724,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 16301,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 7424,
+   "output_tokens_details": {
+    "thinking_tokens": 6273
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 16301,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 7424,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 16301,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 16301
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "modelUsage": {
+   "claude-haiku-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 7424,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 16301,
+    "webSearchRequests": 0,
+    "costUSD": 0.0069724,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 6273,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 16301,
+    "canonicalModel": "claude-haiku-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "stop_reason": "end_turn"
+ }
+}

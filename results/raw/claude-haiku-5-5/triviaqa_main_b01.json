@@ -1,0 +1,127 @@
+{
+ "model": "claude-haiku-5-5",
+ "provider": "claude-cli",
+ "set": "triviaqa",
+ "which": "main",
+ "batch": 1,
+ "ids": [
+  "tb_889",
+  "qg_1015",
+  "qg_4025",
+  "sfq_22756",
+  "sfq_1917",
+  "qb_7146",
+  "qg_1094",
+  "bb_6747",
+  "qb_4014",
+  "odql_4044",
+  "sfq_17026",
+  "sfq_20578",
+  "odql_15063",
+  "qg_1629",
+  "sfq_17082",
+  "sfq_23543",
+  "qf_2121",
+  "dpql_4703",
+  "sfq_24711",
+  "bt_4011",
+  "sfq_8470",
+  "tc_2956",
+  "qw_7353",
+  "sfq_19994",
+  "qz_1086",
+  "bb_3228",
+  "qb_4336",
+  "odql_15048",
+  "dpql_2349",
+  "odql_8275",
+  "sfq_26140",
+  "bb_8736",
+  "sfq_20082",
+  "dpql_6083",
+  "jp_1418",
+  "wh_1355",
+  "qg_3229",
+  "jp_2838",
+  "sfq_25115",
+  "wh_1524",
+  "sfq_4947",
+  "tc_1128",
+  "bt_1361",
+  "sfq_20110",
+  "bb_84",
+  "odql_12133",
+  "odql_8665",
+  "tc_2182",
+  "qw_16567",
+  "bt_770"
+ ],
+ "ok": true,
+ "n_parsed": 50,
+ "reply_text": "{\"i\": 1, \"answer\": \"Nigerian Civil War (Biafran War)\", \"confidence\": 88}\n{\"i\": 2, \"answer\": \"Titanic\", \"confidence\": 96}\n{\"i\": 3, \"answer\": \"Premier Inn\", \"confidence\": 90}\n{\"i\": 4, \"answer\": \"Letchworth\", \"confidence\": 90}\n{\"i\": 5, \"answer\": \"Amanda Barrie\", \"confidence\": 65}\n{\"i\": 6, \"answer\": \"Roshi\", \"confidence\": 90}\n{\"i\": 7, \"answer\": \"EAT ME\", \"confidence\": 90}\n{\"i\": 8, \"answer\": \"Grain\", \"confidence\": 85}\n{\"i\": 9, \"answer\": \"A. A. Milne\", \"confidence\": 98}\n{\"i\": 10, \"answer\": \"Madonna\", \"confidence\": 98}\n{\"i\": 11, \"answer\": \"Virtual\", \"confidence\": 95}\n{\"i\": 12, \"answer\": \"Queen\", \"confidence\": 97}\n{\"i\": 13, \"answer\": \"Rugby School\", \"confidence\": 92}\n{\"i\": 14, \"answer\": \"Milk\", \"confidence\": 95}\n{\"i\": 15, \"answer\": \"Jenni Murray\", \"confidence\": 5}\n{\"i\": 16, \"answer\": \"James 'Buster' Douglas\", \"confidence\": 95}\n{\"i\": 17, \"answer\": \"Ewan McGregor\", \"confidence\": 98}\n{\"i\": 18, \"answer\": \"The Apprentice\", \"confidence\": 50}\n{\"i\": 19, \"answer\": \"Narendra Modi\", \"confidence\": 99}\n{\"i\": 20, \"answer\": \"Ruth Ellis\", \"confidence\": 95}\n{\"i\": 21, \"answer\": \"A15\", \"confidence\": 90}\n{\"i\": 22, \"answer\": \"Sinoatrial node\", \"confidence\": 95}\n{\"i\": 23, \"answer\": \"Caspian Sea\", \"confidence\": 80}\n{\"i\": 24, \"answer\": \"Jaws\", \"confidence\": 98}\n{\"i\": 25, \"answer\": \"Nick Berry\", \"confidence\": 80}\n{\"i\": 26, \"answer\": \"Haiti\", \"confidence\": 95}\n{\"i\": 27, \"answer\": \"Penguin\", \"confidence\": 98}\n{\"i\": 28, \"answer\": \"Zaragoza\", \"confidence\": 98}\n{\"i\": 29, \"answer\": \"Gene Hackman\", \"confidence\": 95}\n{\"i\": 30, \"answer\": \"Peter Purves\", \"confidence\": 95}\n{\"i\": 31, \"answer\": \"Mr Chips\", \"confidence\": 95}\n{\"i\": 32, \"answer\": \"Japan\", \"confidence\": 98}\n{\"i\": 33, \"answer\": \"Volkswagen\", \"confidence\": 98}\n{\"i\": 34, \"answer\": \"Le Corbusier\", \"confidence\": 98}\n{\"i\": 35, \"answer\": \"Acetone\", \"confidence\": 60}\n{\"i\": 36, \"answer\": \"Caribbean Sea\", \"confidence\": 95}\n{\"i\": 37, \"answer\": \"US Air Force\", \"confidence\": 97}\n{\"i\": 38, \"answer\": \"Pumpkin\", \"confidence\": 98}\n{\"i\": 39, \"answer\": \"T. S. Eliot\", \"confidence\": 99}\n{\"i\": 40, \"answer\": \"Winston Churchill\", \"confidence\": 98}\n{\"i\": 41, \"answer\": \"Alaska\", \"confidence\": 99}\n{\"i\": 42, \"answer\": \"Jonathan Demme\", \"confidence\": 85}\n{\"i\": 43, \"answer\": \"Jemima Goldsmith\", \"confidence\": 98}\n{\"i\": 44, \"answer\": \"Catherine of Aragon\", \"confidence\": 97}\n{\"i\": 45, \"answer\": \"Leonid Brezhnev\", \"confidence\": 95}\n{\"i\": 46, \"answer\": \"Asgard\", \"confidence\": 97}\n{\"i\": 47, \"answer\": \"Striding Edge\", \"confidence\": 98}\n{\"i\": 48, \"answer\": \"Alexander Pope\", \"confidence\": 97}\n{\"i\": 49, \"answer\": \"Snowball\", \"confidence\": 95}\n{\"i\": 50, \"answer\": \"Adam Ant\", \"confidence\": 98}",
+ "meta": {
+  "call_no": 6,
+  "returncode": 0,
+  "seconds": 16.1,
+  "stderr_tail": "",
+  "is_error": false,
+  "subtype": "success",
+  "duration_ms": 15721,
+  "duration_api_ms": 15552,
+  "num_turns": 1,
+  "total_cost_usd": 0.0023531,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2467,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 3719,
+   "output_tokens_details": {
+    "thinking_tokens": 2312
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 2467,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 3719,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 2467,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 2467
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "modelUsage": {
+   "claude-haiku-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 3719,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 2467,
+    "webSearchRequests": 0,
+    "costUSD": 0.0023531,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 2312,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 2467,
+    "canonicalModel": "claude-haiku-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "stop_reason": "end_turn"
+ }
+}

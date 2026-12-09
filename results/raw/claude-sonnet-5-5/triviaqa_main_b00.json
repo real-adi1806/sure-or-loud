@@ -1,0 +1,127 @@
+{
+ "model": "claude-sonnet-5-5",
+ "provider": "claude-cli",
+ "set": "triviaqa",
+ "which": "main",
+ "batch": 0,
+ "ids": [
+  "qw_3598",
+  "bb_6957",
+  "dpql_2956",
+  "jp_784",
+  "qb_907",
+  "odql_5215",
+  "bt_4353",
+  "tc_1176",
+  "qb_10061",
+  "wh_1763",
+  "qw_6433",
+  "odql_113",
+  "jp_657",
+  "bt_3133",
+  "qw_12773",
+  "odql_7849",
+  "qw_9384",
+  "bb_7148",
+  "qb_299",
+  "jp_4052",
+  "sfq_12279",
+  "qb_547",
+  "qw_15867",
+  "sfq_13492",
+  "qb_2096",
+  "sfq_15660",
+  "qw_7235",
+  "odql_8784",
+  "qw_8193",
+  "qb_7765",
+  "bb_1736",
+  "sfq_12324",
+  "qz_755",
+  "sfq_6754",
+  "bt_3044",
+  "odql_2385",
+  "tc_1442",
+  "wh_4002",
+  "qg_3023",
+  "dpql_3252",
+  "qf_3542",
+  "odql_4978",
+  "wh_2692",
+  "sfq_20666",
+  "bb_2772",
+  "qw_11376",
+  "odql_13172",
+  "qz_107",
+  "qb_5898",
+  "bb_4879"
+ ],
+ "ok": true,
+ "n_parsed": 50,
+ "reply_text": "{\"i\":1,\"answer\":\"Dado (die)\",\"confidence\":85}\n{\"i\":2,\"answer\":\"40\",\"confidence\":92}\n{\"i\":3,\"answer\":\"Most Valuable Player\",\"confidence\":97}\n{\"i\":4,\"answer\":\"London\",\"confidence\":85}\n{\"i\":5,\"answer\":\"John Hurt\",\"confidence\":96}\n{\"i\":6,\"answer\":\"Shepherd Neame\",\"confidence\":96}\n{\"i\":7,\"answer\":\"Pretenders\",\"confidence\":30}\n{\"i\":8,\"answer\":\"The Full Monty\",\"confidence\":95}\n{\"i\":9,\"answer\":\"Pisces\",\"confidence\":96}\n{\"i\":10,\"answer\":\"Ludo\",\"confidence\":93}\n{\"i\":11,\"answer\":\"Massachusetts\",\"confidence\":98}\n{\"i\":12,\"answer\":\"A Countess from Hong Kong\",\"confidence\":95}\n{\"i\":13,\"answer\":\"A well\",\"confidence\":93}\n{\"i\":14,\"answer\":\"Swimming pool\",\"confidence\":93}\n{\"i\":15,\"answer\":\"George Sand\",\"confidence\":97}\n{\"i\":16,\"answer\":\"Two\",\"confidence\":88}\n{\"i\":17,\"answer\":\"Madagascar\",\"confidence\":99}\n{\"i\":18,\"answer\":\"Plimsoll line\",\"confidence\":93}\n{\"i\":19,\"answer\":\"The Smiths\",\"confidence\":99}\n{\"i\":20,\"answer\":\"Toy Story\",\"confidence\":98}\n{\"i\":21,\"answer\":\"St. Louis Cardinals\",\"confidence\":96}\n{\"i\":22,\"answer\":\"Pablo Picasso\",\"confidence\":96}\n{\"i\":23,\"answer\":\"William Hogarth\",\"confidence\":93}\n{\"i\":24,\"answer\":\"Reginald Bosanquet\",\"confidence\":88}\n{\"i\":25,\"answer\":\"Goya\",\"confidence\":90}\n{\"i\":26,\"answer\":\"1951\",\"confidence\":88}\n{\"i\":27,\"answer\":\"The Mongols (Tatars)\",\"confidence\":55}\n{\"i\":28,\"answer\":\"Red Admiral\",\"confidence\":97}\n{\"i\":29,\"answer\":\"Diffusion\",\"confidence\":88}\n{\"i\":30,\"answer\":\"Milan\",\"confidence\":95}\n{\"i\":31,\"answer\":\"JKL\",\"confidence\":97}\n{\"i\":32,\"answer\":\"William Herschel\",\"confidence\":98}\n{\"i\":33,\"answer\":\"Jack the Ripper\",\"confidence\":98}\n{\"i\":34,\"answer\":\"Fast Eddie Felson\",\"confidence\":93}\n{\"i\":35,\"answer\":\"Supertramp\",\"confidence\":98}\n{\"i\":36,\"answer\":\"The Blind Beggar\",\"confidence\":97}\n{\"i\":37,\"answer\":\"Roger Maris\",\"confidence\":97}\n{\"i\":38,\"answer\":\"GOTCHA\",\"confidence\":93}\n{\"i\":39,\"answer\":\"Cal Ripken Jr.\",\"confidence\":98}\n{\"i\":40,\"answer\":\"Isle of Sheppey\",\"confidence\":90}\n{\"i\":41,\"answer\":\"The Jimmy James Vagabonds\",\"confidence\":70}\n{\"i\":42,\"answer\":\"James Bond\",\"confidence\":97}\n{\"i\":43,\"answer\":\"Carmen Miranda\",\"confidence\":95}\n{\"i\":44,\"answer\":\"Australia\",\"confidence\":98}\n{\"i\":45,\"answer\":\"Fran\u00e7ois Hollande\",\"confidence\":99}\n{\"i\":46,\"answer\":\"The end\",\"confidence\":93}\n{\"i\":47,\"answer\":\"Frans Hals\",\"confidence\":80}\n{\"i\":48,\"answer\":\"Ian Wright\",\"confidence\":80}\n{\"i\":49,\"answer\":\"Argentina\",\"confidence\":97}\n{\"i\":50,\"answer\":\"Ram\",\"confidence\":93}",
+ "meta": {
+  "call_no": 9,
+  "returncode": 0,
+  "seconds": 7.5,
+  "stderr_tail": "",
+  "is_error": false,
+  "subtype": "success",
+  "duration_ms": 7001,
+  "duration_api_ms": 6772,
+  "num_turns": 1,
+  "total_cost_usd": 0.022398,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2496,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 1241,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 2496,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 1241,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 2496,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 2496
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "modelUsage": {
+   "claude-sonnet-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 1241,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 2496,
+    "webSearchRequests": 0,
+    "costUSD": 0.022398,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 0,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 2496,
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "stop_reason": "end_turn"
+ }
+}

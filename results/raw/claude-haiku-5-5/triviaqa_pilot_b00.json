@@ -1,0 +1,87 @@
+{
+ "model": "claude-haiku-5-5",
+ "provider": "claude-cli",
+ "set": "triviaqa",
+ "which": "pilot",
+ "batch": 0,
+ "ids": [
+  "odql_14204",
+  "dpql_2596",
+  "tc_2758",
+  "sfq_5941",
+  "wh_1998",
+  "sfq_24487",
+  "qg_2784",
+  "sfq_7739",
+  "qw_10489",
+  "qw_3390"
+ ],
+ "ok": true,
+ "n_parsed": 10,
+ "reply_text": "{\"i\": 1, \"answer\": \"Benbecula\", \"confidence\": 85}\n{\"i\": 2, \"answer\": \"Dover\", \"confidence\": 95}\n{\"i\": 3, \"answer\": \"Arithmetic\", \"confidence\": 90}\n{\"i\": 4, \"answer\": \"Troy\", \"confidence\": 96}\n{\"i\": 5, \"answer\": \"Saint Aidan\", \"confidence\": 93}\n{\"i\": 6, \"answer\": \"David Jason\", \"confidence\": 90}\n{\"i\": 7, \"answer\": \"Pike Place Market\", \"confidence\": 70}\n{\"i\": 8, \"answer\": \"Beaujolais\", \"confidence\": 97}\n{\"i\": 9, \"answer\": \"Desperate Housewives\", \"confidence\": 8}\n{\"i\": 10, \"answer\": \"Winnipeg\", \"confidence\": 98}",
+ "meta": {
+  "call_no": 3,
+  "returncode": 0,
+  "seconds": 5.6,
+  "stderr_tail": "",
+  "is_error": false,
+  "subtype": "success",
+  "duration_ms": 4736,
+  "duration_api_ms": 4715,
+  "num_turns": 1,
+  "total_cost_usd": 0.000731,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1179,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 990,
+   "output_tokens_details": {
+    "thinking_tokens": 714
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1179,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 990,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 1179,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1179
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "modelUsage": {
+   "claude-haiku-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 990,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 1179,
+    "webSearchRequests": 0,
+    "costUSD": 0.000731,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 714,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 1179,
+    "canonicalModel": "claude-haiku-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "stop_reason": "end_turn"
+ }
+}

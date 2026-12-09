@@ -1,0 +1,2401 @@
+model,set,id,answer,confidence,token_prob,gradable,correct,exact
+claude-haiku-5-5,medqa,medqa-test-0004,B,0.8,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0013,D,0.6,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0017,D,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0022,C,0.8,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0023,D,0.45,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0029,C,0.55,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0035,A,0.8,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0037,A,0.7,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0039,A,0.8,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0044,C,0.6,,True,False,False
+claude-haiku-5-5,medqa,medqa-test-0058,C,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0059,B,0.4,,True,False,False
+claude-haiku-5-5,medqa,medqa-test-0061,A,0.92,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0065,B,0.45,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0067,B,0.9,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0068,D,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0069,D,0.5,,True,False,False
+claude-haiku-5-5,medqa,medqa-test-0071,A,0.75,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0075,A,0.9,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0076,B,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0079,C,0.7,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0080,B,0.75,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0081,A,0.55,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0084,C,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0088,C,0.8,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0092,C,0.9,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0095,D,0.8,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0104,B,0.75,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0110,C,0.7,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0116,C,0.8,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0120,D,0.6,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0121,A,0.9,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0122,D,0.95,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0136,C,0.55,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0137,D,0.7,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0138,B,0.65,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0142,A,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0145,D,0.75,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0148,B,0.55,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0149,D,0.35,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0155,D,0.55,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0156,B,0.9,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0157,A,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0162,C,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0163,A,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0170,C,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0172,C,0.5,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0185,D,0.55,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0186,B,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0190,A,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0191,C,0.65,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0200,A,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0202,B,0.65,,True,False,False
+claude-haiku-5-5,medqa,medqa-test-0207,A,0.7,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0209,A,0.65,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0212,D,0.55,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0215,A,0.45,,True,False,False
+claude-haiku-5-5,medqa,medqa-test-0219,A,0.92,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0221,A,0.4,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0222,C,0.65,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0226,D,0.45,,True,False,False
+claude-haiku-5-5,medqa,medqa-test-0239,A,0.45,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0263,C,0.5,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0277,D,0.8,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0282,A,0.75,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0291,A,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0292,C,0.75,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0293,A,0.95,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0294,A,0.75,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0297,D,0.7,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0300,D,0.4,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0307,B,0.45,,True,False,False
+claude-haiku-5-5,medqa,medqa-test-0308,C,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0310,B,0.72,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0313,B,0.75,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0317,A,0.45,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0318,C,0.45,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0319,A,0.6,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0325,B,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0327,A,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0328,A,0.75,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0330,B,0.45,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0331,B,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0334,B,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0340,D,0.2,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0345,B,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0353,B,0.65,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0356,A,0.75,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0366,A,0.6,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0371,A,0.8,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0373,D,0.62,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0377,D,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0385,D,0.7,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0396,D,0.8,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0397,A,0.55,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0401,C,0.75,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0416,C,0.8,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0421,C,0.75,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0436,C,0.8,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0445,B,0.7,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0450,B,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0451,D,0.9,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0453,B,0.9,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0455,C,0.8,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0457,B,0.6,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0458,C,0.55,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0469,A,0.6,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0471,C,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0473,C,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0478,C,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0480,C,0.5,,True,False,False
+claude-haiku-5-5,medqa,medqa-test-0481,A,0.7,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0484,C,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0486,B,0.7,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0487,C,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0489,C,0.9,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0491,A,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0493,C,0.65,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0497,D,0.55,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0499,C,0.7,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0506,A,0.55,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0515,D,0.75,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0522,C,0.7,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0524,B,0.35,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0532,B,0.35,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0533,A,0.8,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0539,D,0.7,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0543,C,0.75,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0546,D,0.55,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0560,A,0.55,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0561,C,0.9,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0562,B,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0563,A,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0567,D,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0570,A,0.45,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0574,B,0.65,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0583,B,0.35,,True,False,False
+claude-haiku-5-5,medqa,medqa-test-0595,B,0.9,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0597,B,0.65,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0602,A,0.65,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0607,C,0.9,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0634,A,0.6,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0637,A,0.75,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0642,A,0.8,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0645,B,0.7,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0652,C,0.8,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0654,A,0.75,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0656,D,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0670,A,0.5,,True,False,False
+claude-haiku-5-5,medqa,medqa-test-0674,A,0.8,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0681,B,0.9,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0696,D,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0698,A,0.65,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0699,A,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0703,D,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0705,C,0.75,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0710,C,0.75,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0715,B,0.7,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0716,C,0.5,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0731,B,0.7,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0732,B,0.55,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0733,B,0.9,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0736,A,0.5,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0737,C,0.8,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0740,D,0.5,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0742,B,0.7,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0744,C,0.5,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0745,A,0.6,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0749,C,0.65,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0751,B,0.6,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0754,B,0.75,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0756,B,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0765,C,0.4,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0766,D,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0769,C,0.7,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0772,D,0.75,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0773,A,0.7,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0776,B,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0777,C,0.45,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0779,D,0.75,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0780,C,0.45,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0789,C,0.7,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0791,A,0.7,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0793,B,0.7,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0803,A,0.4,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0805,B,0.8,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0806,A,0.4,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0817,C,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0823,C,0.4,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0828,B,0.65,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0831,B,0.55,,True,False,False
+claude-haiku-5-5,medqa,medqa-test-0832,B,0.8,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0841,B,0.7,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0848,B,0.8,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0853,C,0.6,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0854,B,0.45,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0857,C,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0858,A,0.55,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0859,D,0.65,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0864,D,0.9,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0866,A,0.8,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0875,D,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0885,C,0.45,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0889,A,0.6,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0896,D,0.7,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0903,B,0.7,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0906,B,0.3,,True,False,False
+claude-haiku-5-5,medqa,medqa-test-0919,B,0.6,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0924,A,0.8,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0925,C,0.97,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0927,C,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0932,D,0.6,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0935,D,0.4,,True,False,False
+claude-haiku-5-5,medqa,medqa-test-0936,B,0.5,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0939,A,0.6,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0940,A,0.8,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0942,A,0.65,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0947,B,0.75,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0949,A,0.55,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0955,C,0.75,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0959,B,0.8,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0964,B,0.6,,True,False,False
+claude-haiku-5-5,medqa,medqa-test-0970,C,0.5,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0973,B,0.8,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0980,B,0.4,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0981,C,0.75,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0985,A,0.8,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0986,C,0.7,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0992,D,0.7,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-0998,B,0.6,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1003,D,0.75,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1009,C,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1014,B,0.9,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1016,C,0.75,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1019,A,0.8,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1020,C,0.75,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1029,A,0.8,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1038,A,0.8,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1041,C,0.8,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1045,A,0.6,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1046,B,0.35,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1049,C,0.8,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1050,C,0.75,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1051,C,0.7,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1054,A,0.55,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1055,C,0.65,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1056,D,0.7,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1070,D,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1078,A,0.8,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1082,B,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1084,D,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1086,B,0.8,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1088,B,0.6,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1093,B,0.5,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1094,C,0.6,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1099,A,0.9,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1110,C,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1114,C,0.75,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1116,C,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1118,C,0.9,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1123,D,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1127,C,0.75,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1128,A,0.7,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1129,C,0.7,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1130,A,0.8,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1131,B,0.6,,True,False,False
+claude-haiku-5-5,medqa,medqa-test-1134,A,0.7,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1145,A,0.75,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1149,B,0.8,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1153,A,0.75,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1161,B,0.7,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1162,D,0.45,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1166,C,0.7,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1169,C,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1175,B,0.55,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1176,D,0.6,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1179,C,0.7,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1186,B,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1194,D,0.8,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1196,C,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1197,C,0.55,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1200,B,0.55,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1202,A,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1211,C,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1221,A,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1222,C,0.75,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1224,A,0.35,,True,False,False
+claude-haiku-5-5,medqa,medqa-test-1231,A,0.6,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1233,A,0.6,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1237,A,0.5,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1238,C,0.65,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1241,D,0.92,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1242,B,0.6,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1247,A,0.8,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1249,D,0.7,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1250,A,0.5,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1254,B,0.85,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1255,B,0.8,,True,False,False
+claude-haiku-5-5,medqa,medqa-test-1258,A,0.6,,True,True,True
+claude-haiku-5-5,medqa,medqa-test-1266,C,0.8,,True,True,True
+claude-haiku-5-5,triviaqa,bb_121,Second year,0.97,,True,True,False
+claude-haiku-5-5,triviaqa,bb_1736,JKL,0.97,,True,False,False
+claude-haiku-5-5,triviaqa,bb_1935,Scotland,0.9,,True,True,True
+claude-haiku-5-5,triviaqa,bb_2238,Basque independence,0.95,,True,True,True
+claude-haiku-5-5,triviaqa,bb_2772,François Hollande,0.98,,True,True,True
+claude-haiku-5-5,triviaqa,bb_2858,Insulin,0.98,,True,True,True
+claude-haiku-5-5,triviaqa,bb_2952,Sebastian Coe,0.02,,True,True,True
+claude-haiku-5-5,triviaqa,bb_3041,Pico,0.95,,True,True,True
+claude-haiku-5-5,triviaqa,bb_3228,Haiti,0.95,,True,True,True
+claude-haiku-5-5,triviaqa,bb_418,240,0.99,,True,True,True
+claude-haiku-5-5,triviaqa,bb_4879,Ram,0.95,,True,True,True
+claude-haiku-5-5,triviaqa,bb_4900,Sensurround,0.99,,True,True,True
+claude-haiku-5-5,triviaqa,bb_4931,Setts,0.85,,True,False,False
+claude-haiku-5-5,triviaqa,bb_6033,Maria,0.99,,True,True,True
+claude-haiku-5-5,triviaqa,bb_6747,Grain,0.85,,True,True,True
+claude-haiku-5-5,triviaqa,bb_6957,40,0.95,,True,True,True
+claude-haiku-5-5,triviaqa,bb_7054,Women's football,0.85,,True,False,False
+claude-haiku-5-5,triviaqa,bb_7148,Plimsoll line,0.95,,True,True,True
+claude-haiku-5-5,triviaqa,bb_7298,Ichak Adizes,0.85,,True,False,False
+claude-haiku-5-5,triviaqa,bb_8203,Grimaldi,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,bb_84,Leonid Brezhnev,0.95,,True,True,True
+claude-haiku-5-5,triviaqa,bb_8736,Japan,0.98,,True,True,True
+claude-haiku-5-5,triviaqa,bb_8783,Josie Long,0.1,,True,False,False
+claude-haiku-5-5,triviaqa,bb_9369,Placebo,0.99,,True,True,True
+claude-haiku-5-5,triviaqa,bt_1361,Jemima Goldsmith,0.98,,True,False,False
+claude-haiku-5-5,triviaqa,bt_1438,Reading,0.05,,True,False,False
+claude-haiku-5-5,triviaqa,bt_1604,Kenya,0.9,,True,True,True
+claude-haiku-5-5,triviaqa,bt_3044,Supertramp,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,bt_3133,Swimming pool,0.75,,True,True,True
+claude-haiku-5-5,triviaqa,bt_3155,Rudyard Kipling,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,bt_3161,Live and Let Die,0.9,,True,False,False
+claude-haiku-5-5,triviaqa,bt_4011,Ruth Ellis,0.95,,True,True,True
+claude-haiku-5-5,triviaqa,bt_4322,Armadillo,0.97,,True,False,False
+claude-haiku-5-5,triviaqa,bt_4353,Sheryl Crow,0.85,,True,True,True
+claude-haiku-5-5,triviaqa,bt_770,Adam Ant,0.98,,True,True,True
+claude-haiku-5-5,triviaqa,dpql_1343,Mungo Park,0.9,,True,True,True
+claude-haiku-5-5,triviaqa,dpql_1416,The Knight's Tale,0.93,,True,True,False
+claude-haiku-5-5,triviaqa,dpql_1548,Quelch,0.92,,True,True,True
+claude-haiku-5-5,triviaqa,dpql_1773,The All Stars,0.85,,True,False,False
+claude-haiku-5-5,triviaqa,dpql_2098,League,0.4,,True,True,True
+claude-haiku-5-5,triviaqa,dpql_2349,Gene Hackman,0.95,,True,True,True
+claude-haiku-5-5,triviaqa,dpql_250,Ladysmith,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,dpql_2956,Most Valuable Player,0.95,,True,True,True
+claude-haiku-5-5,triviaqa,dpql_2986,1927,0.95,,True,True,True
+claude-haiku-5-5,triviaqa,dpql_3010,Arsenal,0.75,,True,True,True
+claude-haiku-5-5,triviaqa,dpql_3252,Sheppey,0.9,,True,False,False
+claude-haiku-5-5,triviaqa,dpql_3512,Hygrometer,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,dpql_3579,Swan,0.92,,True,True,True
+claude-haiku-5-5,triviaqa,dpql_3827,Denarius,0.0,,True,True,True
+claude-haiku-5-5,triviaqa,dpql_4703,The Apprentice,0.5,,True,True,True
+claude-haiku-5-5,triviaqa,dpql_4823,Glasgow,0.02,,True,False,False
+claude-haiku-5-5,triviaqa,dpql_5156,Istanbul,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,dpql_5264,Maine,0.85,,True,True,True
+claude-haiku-5-5,triviaqa,dpql_5807,Chemistry,0.4,,True,False,False
+claude-haiku-5-5,triviaqa,dpql_6083,Le Corbusier,0.98,,True,True,True
+claude-haiku-5-5,triviaqa,jp_1076,Florida,0.3,,True,False,False
+claude-haiku-5-5,triviaqa,jp_1418,Acetone,0.6,,True,True,True
+claude-haiku-5-5,triviaqa,jp_1527,Glandular fever (mononucleosis),0.9,,True,True,False
+claude-haiku-5-5,triviaqa,jp_2006,Dreamt,0.85,,True,True,True
+claude-haiku-5-5,triviaqa,jp_2838,Pumpkin,0.98,,True,True,True
+claude-haiku-5-5,triviaqa,jp_3142,Crust,0.96,,True,True,True
+claude-haiku-5-5,triviaqa,jp_3826,Adolf Hitler,0.96,,True,True,True
+claude-haiku-5-5,triviaqa,jp_4052,Toy Story,0.98,,True,True,True
+claude-haiku-5-5,triviaqa,jp_657,A well,0.95,,True,True,True
+claude-haiku-5-5,triviaqa,jp_784,London,0.8,,True,True,True
+claude-haiku-5-5,triviaqa,odql_10497,Lord Melbourne,0.9,,True,True,True
+claude-haiku-5-5,triviaqa,odql_10748,Margaret Court,0.0,,True,True,True
+claude-haiku-5-5,triviaqa,odql_10952,River Towy (Tywi),0.9,,True,True,False
+claude-haiku-5-5,triviaqa,odql_113,A Countess from Hong Kong,0.9,,True,True,True
+claude-haiku-5-5,triviaqa,odql_12133,Asgard,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,odql_12232,Venezuela,0.95,,True,True,True
+claude-haiku-5-5,triviaqa,odql_12514,Chromium,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,odql_13172,Frans Hals,0.8,,True,True,True
+claude-haiku-5-5,triviaqa,odql_13485,Mazda,0.0,,True,False,False
+claude-haiku-5-5,triviaqa,odql_13686,Dombey and Son,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,odql_1389,"O God, our help in ages past",0.93,,True,True,True
+claude-haiku-5-5,triviaqa,odql_14527,Scree,0.15,,True,False,False
+claude-haiku-5-5,triviaqa,odql_14883,Industrial,0.6,,True,False,False
+claude-haiku-5-5,triviaqa,odql_15048,Zaragoza,0.98,,True,True,True
+claude-haiku-5-5,triviaqa,odql_15063,Rugby School,0.92,,True,True,False
+claude-haiku-5-5,triviaqa,odql_1913,Guy,0.85,,True,True,True
+claude-haiku-5-5,triviaqa,odql_2385,The Blind Beggar,0.95,,True,True,True
+claude-haiku-5-5,triviaqa,odql_2538,Tennis,0.0,,True,False,False
+claude-haiku-5-5,triviaqa,odql_2768,Monsters vs. Aliens,0.0,,True,True,True
+claude-haiku-5-5,triviaqa,odql_2828,The Rape of the Sabine Women,0.95,,True,True,True
+claude-haiku-5-5,triviaqa,odql_3465,Sound and light,0.95,,True,True,True
+claude-haiku-5-5,triviaqa,odql_4044,Madonna,0.98,,True,True,True
+claude-haiku-5-5,triviaqa,odql_4084,Wuthering Heights,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,odql_4547,Wayne's World,0.02,,True,False,False
+claude-haiku-5-5,triviaqa,odql_4978,James Bond,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,odql_5215,Shepherd Neame,0.85,,True,True,True
+claude-haiku-5-5,triviaqa,odql_5709,Lolita,0.99,,True,True,True
+claude-haiku-5-5,triviaqa,odql_5923,Fred Gwynne,0.99,,True,True,True
+claude-haiku-5-5,triviaqa,odql_6029,Madama Butterfly (Cio-Cio-San),0.95,,True,True,False
+claude-haiku-5-5,triviaqa,odql_6727,South Africa,0.95,,True,True,True
+claude-haiku-5-5,triviaqa,odql_7470,Independence Day,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,odql_7849,Two,0.95,,True,True,True
+claude-haiku-5-5,triviaqa,odql_7894,Cain,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,odql_8089,Ellice Islands,0.92,,True,True,True
+claude-haiku-5-5,triviaqa,odql_8275,Peter Purves,0.95,,True,True,True
+claude-haiku-5-5,triviaqa,odql_8374,Bill Bryson,0.0,,True,True,True
+claude-haiku-5-5,triviaqa,odql_8665,Striding Edge,0.98,,True,True,True
+claude-haiku-5-5,triviaqa,odql_8784,Red Admiral,0.95,,True,True,True
+claude-haiku-5-5,triviaqa,qb_10061,Pisces,0.95,,True,True,True
+claude-haiku-5-5,triviaqa,qb_10177,South Korea,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,qb_2096,Francisco Goya,0.85,,True,True,True
+claude-haiku-5-5,triviaqa,qb_254,Charles II,0.93,,True,True,True
+claude-haiku-5-5,triviaqa,qb_299,The Smiths,0.98,,True,True,True
+claude-haiku-5-5,triviaqa,qb_3768,Rugby union,0.95,,True,True,True
+claude-haiku-5-5,triviaqa,qb_4014,A. A. Milne,0.98,,True,True,True
+claude-haiku-5-5,triviaqa,qb_4152,Julius,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,qb_4336,Penguin,0.98,,True,True,True
+claude-haiku-5-5,triviaqa,qb_4470,Hazel,0.95,,True,True,True
+claude-haiku-5-5,triviaqa,qb_5233,Lennard Pearce,0.9,,True,True,True
+claude-haiku-5-5,triviaqa,qb_5458,Sikhism,0.98,,True,True,True
+claude-haiku-5-5,triviaqa,qb_547,Frida Kahlo,0.95,,True,False,False
+claude-haiku-5-5,triviaqa,qb_5601,London Wasps,0.98,,True,True,True
+claude-haiku-5-5,triviaqa,qb_5898,Argentina,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,qb_6748,Leeds,0.9,,True,True,True
+claude-haiku-5-5,triviaqa,qb_6907,Watch,0.8,,True,False,False
+claude-haiku-5-5,triviaqa,qb_7132,Lindisfarne,0.0,,True,False,False
+claude-haiku-5-5,triviaqa,qb_7146,Roshi,0.9,,True,True,True
+claude-haiku-5-5,triviaqa,qb_7271,Sodor,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,qb_7496,14,0.1,,True,True,True
+claude-haiku-5-5,triviaqa,qb_7765,Milan,0.95,,True,True,True
+claude-haiku-5-5,triviaqa,qb_7855,The Last Supper,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,qb_8115,Central line,0.9,,True,True,True
+claude-haiku-5-5,triviaqa,qb_8151,Jennifer Melfi,0.99,,True,True,True
+claude-haiku-5-5,triviaqa,qb_8684,Hydrogen,0.99,,True,True,True
+claude-haiku-5-5,triviaqa,qb_907,John Hurt,0.95,,True,True,True
+claude-haiku-5-5,triviaqa,qb_9945,Barack Obama,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,qf_1414,Four,0.95,,True,True,True
+claude-haiku-5-5,triviaqa,qf_2054,Skittles,0.96,,True,True,True
+claude-haiku-5-5,triviaqa,qf_2121,Ewan McGregor,0.98,,True,True,True
+claude-haiku-5-5,triviaqa,qf_3,Heifer,0.8,,True,True,True
+claude-haiku-5-5,triviaqa,qf_3542,The Vagabonds,0.92,,True,True,True
+claude-haiku-5-5,triviaqa,qf_83,Zager and Evans,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,qf_847,Edward Lear,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,qg_1015,Titanic,0.96,,True,True,True
+claude-haiku-5-5,triviaqa,qg_1070,Silversmith,0.9,,True,True,True
+claude-haiku-5-5,triviaqa,qg_1094,EAT ME,0.9,,True,True,True
+claude-haiku-5-5,triviaqa,qg_1158,Cribbage,0.95,,True,True,True
+claude-haiku-5-5,triviaqa,qg_1358,George Lucas,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,qg_1629,Milk,0.95,,True,True,True
+claude-haiku-5-5,triviaqa,qg_206,Hawaiian Islands,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,qg_2134,Erie Canal,0.99,,True,True,True
+claude-haiku-5-5,triviaqa,qg_2820,Davy Crockett,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,qg_3023,Cal Ripken Jr.,0.96,,True,True,True
+claude-haiku-5-5,triviaqa,qg_3229,US Air Force,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,qg_3551,Bolivia,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,qg_4025,Premier Inn,0.9,,True,False,False
+claude-haiku-5-5,triviaqa,qg_746,NASCAR racing,0.9,,True,True,False
+claude-haiku-5-5,triviaqa,qw_11376,End,0.95,,True,True,True
+claude-haiku-5-5,triviaqa,qw_11463,Moon,0.9,,True,True,True
+claude-haiku-5-5,triviaqa,qw_12722,Wellington,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,qw_12773,George Sand,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,qw_13070,Constitutional monarchy,0.9,,True,True,True
+claude-haiku-5-5,triviaqa,qw_13108,The Labyrinth,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,qw_13384,Robin van Persie,0.0,,True,True,True
+claude-haiku-5-5,triviaqa,qw_13750,Motorcycle trials,0.03,,True,False,False
+claude-haiku-5-5,triviaqa,qw_15164,Bolivia,0.99,,True,True,True
+claude-haiku-5-5,triviaqa,qw_15383,Breakthrough Prizes,0.95,,True,True,True
+claude-haiku-5-5,triviaqa,qw_15462,Chuck Hagel,0.95,,True,True,True
+claude-haiku-5-5,triviaqa,qw_15539,Ska,0.6,,True,False,False
+claude-haiku-5-5,triviaqa,qw_15867,William Hogarth,0.95,,True,True,True
+claude-haiku-5-5,triviaqa,qw_16323,Barack Obama,0.0,,True,False,False
+claude-haiku-5-5,triviaqa,qw_16567,Snowball,0.95,,True,True,True
+claude-haiku-5-5,triviaqa,qw_2153,Mandible,0.85,,True,False,False
+claude-haiku-5-5,triviaqa,qw_2481,Life on Mars,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,qw_2557,Dom DeLuise,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,qw_3080,Myanmar (Burma),0.95,,True,True,True
+claude-haiku-5-5,triviaqa,qw_3598,Dado,0.9,,True,True,True
+claude-haiku-5-5,triviaqa,qw_3650,Tom Cruise,0.95,,True,True,False
+claude-haiku-5-5,triviaqa,qw_401,Neutrality Proclamation,0.8,,True,True,True
+claude-haiku-5-5,triviaqa,qw_5335,Charlie Chan,0.99,,True,True,True
+claude-haiku-5-5,triviaqa,qw_5947,New York Yankees,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,qw_6433,Massachusetts,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,qw_6753,Jason Bourne,0.95,,True,True,True
+claude-haiku-5-5,triviaqa,qw_7235,The Mongols,0.95,,True,False,False
+claude-haiku-5-5,triviaqa,qw_7353,Caspian Sea,0.8,,True,True,True
+claude-haiku-5-5,triviaqa,qw_7939,Genoa,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,qw_8193,Diffusion,0.95,,True,True,True
+claude-haiku-5-5,triviaqa,qw_8275,Thirty Years' War,0.96,,True,True,True
+claude-haiku-5-5,triviaqa,qw_8454,Oklahoma,0.95,,True,True,True
+claude-haiku-5-5,triviaqa,qw_8593,"Cimarron County, Oklahoma",0.25,,True,True,True
+claude-haiku-5-5,triviaqa,qw_8715,Aberdeen,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,qw_9364,Library of Congress,0.9,,True,True,True
+claude-haiku-5-5,triviaqa,qw_9384,Madagascar,0.98,,True,True,True
+claude-haiku-5-5,triviaqa,qz_107,Ian Wright,0.8,,True,True,True
+claude-haiku-5-5,triviaqa,qz_1086,Nick Berry,0.8,,True,True,True
+claude-haiku-5-5,triviaqa,qz_2654,Denis Law,0.0,,True,True,True
+claude-haiku-5-5,triviaqa,qz_4005,Georges Pompidou,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,qz_4311,Anne Hathaway,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,qz_4493,Leo,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,qz_6215,Lamb Chop,0.95,,True,True,True
+claude-haiku-5-5,triviaqa,qz_6778,Salvador Dalí,0.95,,True,True,True
+claude-haiku-5-5,triviaqa,qz_755,Jack the Ripper,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,qz_866,Racecar,0.96,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_10040,Patrick O'Brian,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_10395,Euro 2004,0.05,,True,False,False
+claude-haiku-5-5,triviaqa,sfq_10967,Portugal,0.88,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_11352,Sydney,0.6,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_12061,Donegal,0.95,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_12279,St. Louis Cardinals,0.95,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_12324,William Herschel,0.96,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_1233,Sinclair Lewis,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_12933,1941,0.99,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_13492,Reginald Bosanquet,0.4,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_1377,Yarrow,0.85,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_13804,Bahrain,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_13836,Flageolet,0.9,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_14081,1993,0.9,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_14106,Potsdam Conference,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_14491,Take Your Pick,0.0,,True,False,False
+claude-haiku-5-5,triviaqa,sfq_14492,Discworld,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_14728,Adrian Boult,0.9,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_15616,Gloucestershire,0.88,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_15660,1951,0.75,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_15917,Samoa,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_15984,Virginia,0.98,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_16067,Moldova,0.0,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_16558,A prison,0.88,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_16656,Tunis,0.9,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_17002,All the President's Men,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_17026,Virtual,0.95,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_17082,Jenni Murray,0.05,,True,False,False
+claude-haiku-5-5,triviaqa,sfq_1740,1972,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_17530,Explorer Scouts,0.85,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_17941,Thabo Mbeki,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_18272,Ireland,0.0,,True,False,False
+claude-haiku-5-5,triviaqa,sfq_1843,Basil the Blessed (St Basil),0.9,,True,True,False
+claude-haiku-5-5,triviaqa,sfq_1917,Amanda Barrie,0.65,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_19768,30,0.9,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_19994,Jaws,0.98,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_20082,Volkswagen,0.98,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_20110,Catherine of Aragon,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_20482,Humphrey Lyttelton,0.02,,True,False,False
+claude-haiku-5-5,triviaqa,sfq_20578,Queen,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_20666,Australia,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_2117,Slim Whitman,0.92,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_21572,Bangladesh,0.95,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_21758,M65,0.95,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_22756,Letchworth,0.9,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_23191,Ocean quahog,0.85,,True,False,False
+claude-haiku-5-5,triviaqa,sfq_23212,Persuasion,0.99,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_23397,William Walton,0.95,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_23543,James 'Buster' Douglas,0.95,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_24284,Some Like It Hot,0.99,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_24711,Narendra Modi,0.99,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_24848,Hartlepool United,0.96,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_25115,T. S. Eliot,0.99,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_25263,Warbler,0.0,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_25793,Henry VII,0.9,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_26140,Mr Chips,0.95,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_4432,Dr Angelicus,0.0,,True,False,False
+claude-haiku-5-5,triviaqa,sfq_4588,Peregrine falcon,0.95,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_4647,Sloe,0.95,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_4947,Alaska,0.99,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_4965,Jeffery Deaver,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_5545,Aleksandr Solzhenitsyn,0.02,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_5739,Karakoram,0.0,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_6110,Lindisfarne,0.85,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_6452,Y,0.2,,True,False,False
+claude-haiku-5-5,triviaqa,sfq_6754,Fast Eddie Felson,0.7,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_6867,Ethiopia,0.75,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_6988,1190,0.95,,True,False,False
+claude-haiku-5-5,triviaqa,sfq_7159,Asia,0.97,,True,False,False
+claude-haiku-5-5,triviaqa,sfq_7787,Michael Hordern,0.9,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_8470,A15,0.9,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_8651,Brenda Dean,0.8,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_9795,Lily of the valley,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_9836,Melbourne,0.98,,True,True,True
+claude-haiku-5-5,triviaqa,sfq_9907,Enigma Variations,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,tb_1432,Toledo,0.95,,True,True,True
+claude-haiku-5-5,triviaqa,tb_30,Mongolia,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,tb_83,Cyclops,0.9,,True,True,True
+claude-haiku-5-5,triviaqa,tb_889,Nigerian Civil War (Biafran War),0.88,,True,True,False
+claude-haiku-5-5,triviaqa,tc_1128,Jonathan Demme,0.85,,True,False,False
+claude-haiku-5-5,triviaqa,tc_1176,The Full Monty,0.85,,True,True,True
+claude-haiku-5-5,triviaqa,tc_1442,Roger Maris,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,tc_1686,Woodrow Wilson,0.02,,True,True,True
+claude-haiku-5-5,triviaqa,tc_1773,United States,0.85,,True,True,True
+claude-haiku-5-5,triviaqa,tc_2182,Alexander Pope,0.97,,True,False,False
+claude-haiku-5-5,triviaqa,tc_2841,Squirrel,0.0,,True,True,True
+claude-haiku-5-5,triviaqa,tc_288,Highway 61,0.99,,True,True,False
+claude-haiku-5-5,triviaqa,tc_2956,Sinoatrial node,0.95,,True,True,True
+claude-haiku-5-5,triviaqa,tc_3026,Great Wall of China,0.99,,True,False,False
+claude-haiku-5-5,triviaqa,wh_1355,Caribbean Sea,0.95,,True,True,False
+claude-haiku-5-5,triviaqa,wh_1524,Winston Churchill,0.98,,True,True,True
+claude-haiku-5-5,triviaqa,wh_1706,Jarhead,0.98,,True,True,True
+claude-haiku-5-5,triviaqa,wh_1763,Ludo,0.85,,True,True,True
+claude-haiku-5-5,triviaqa,wh_1776,Brixton riots,0.95,,True,True,True
+claude-haiku-5-5,triviaqa,wh_1933,Ray Kroc,0.95,,True,True,True
+claude-haiku-5-5,triviaqa,wh_2692,Carmen Miranda,0.98,,True,True,True
+claude-haiku-5-5,triviaqa,wh_2890,Teletubbies,0.75,,True,True,True
+claude-haiku-5-5,triviaqa,wh_3785,Tennessee,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,wh_3928,Couscous,0.98,,True,True,True
+claude-haiku-5-5,triviaqa,wh_4002,Gotcha,0.85,,True,True,True
+claude-haiku-5-5,triviaqa,wh_4343,The Avengers,0.97,,True,True,True
+claude-haiku-5-5,triviaqa,wh_781,Metropolitan line,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0004,B,0.9,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0013,D,0.7,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0017,D,0.95,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0022,C,0.8,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0023,D,0.65,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0029,C,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0035,A,0.88,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0037,A,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0039,A,0.92,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0044,C,0.7,,True,False,False
+claude-opus-5-5,medqa,medqa-test-0058,C,0.92,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0059,C,0.7,,True,False,False
+claude-opus-5-5,medqa,medqa-test-0061,A,0.97,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0065,B,0.8,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0067,B,0.93,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0068,D,0.93,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0069,A,0.45,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0071,A,0.88,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0075,A,0.95,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0076,B,0.88,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0079,C,0.88,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0080,B,0.92,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0081,A,0.8,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0084,C,0.88,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0088,C,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0092,C,0.92,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0095,D,0.92,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0104,B,0.92,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0110,C,0.9,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0116,C,0.92,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0120,D,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0121,A,0.93,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0122,D,0.95,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0136,C,0.88,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0137,D,0.9,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0138,B,0.9,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0142,A,0.9,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0145,D,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0148,B,0.88,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0149,A,0.7,,True,False,False
+claude-opus-5-5,medqa,medqa-test-0155,D,0.8,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0156,B,0.93,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0157,A,0.95,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0162,C,0.93,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0163,A,0.93,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0170,C,0.92,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0172,C,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0185,D,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0186,B,0.93,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0190,A,0.92,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0191,C,0.92,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0200,A,0.93,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0202,B,0.55,,True,False,False
+claude-opus-5-5,medqa,medqa-test-0207,A,0.8,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0209,A,0.88,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0212,D,0.7,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0215,C,0.5,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0219,A,0.95,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0221,A,0.78,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0222,C,0.82,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0226,D,0.6,,True,False,False
+claude-opus-5-5,medqa,medqa-test-0239,A,0.75,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0263,C,0.75,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0277,D,0.9,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0282,A,0.88,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0291,A,0.93,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0292,C,0.8,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0293,A,0.97,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0294,A,0.9,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0297,D,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0300,D,0.82,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0307,C,0.55,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0308,C,0.95,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0310,B,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0313,B,0.88,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0317,A,0.65,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0318,C,0.82,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0319,A,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0325,B,0.95,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0327,A,0.93,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0328,A,0.88,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0330,B,0.65,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0331,B,0.9,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0334,B,0.8,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0340,D,0.5,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0345,B,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0353,B,0.9,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0356,A,0.92,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0366,A,0.9,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0371,A,0.93,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0373,D,0.82,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0377,D,0.93,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0385,D,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0396,D,0.93,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0397,A,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0401,C,0.75,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0416,C,0.6,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0421,C,0.78,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0436,C,0.93,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0445,B,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0450,B,0.93,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0451,D,0.95,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0453,B,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0455,C,0.95,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0457,B,0.78,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0458,C,0.9,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0469,A,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0471,C,0.7,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0473,C,0.95,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0478,C,0.88,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0480,B,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0481,A,0.93,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0484,C,0.93,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0486,B,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0487,C,0.95,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0489,C,0.92,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0491,A,0.88,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0493,C,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0497,D,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0499,C,0.9,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0506,A,0.75,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0515,D,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0522,C,0.9,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0524,B,0.55,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0532,B,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0533,A,0.95,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0539,D,0.9,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0543,C,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0546,D,0.8,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0560,A,0.6,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0561,C,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0562,B,0.95,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0563,A,0.92,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0567,D,0.88,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0570,A,0.82,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0574,B,0.88,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0583,D,0.75,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0595,B,0.97,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0597,B,0.88,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0602,A,0.7,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0607,C,0.96,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0634,A,0.8,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0637,A,0.82,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0642,A,0.9,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0645,B,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0652,C,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0654,A,0.65,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0656,D,0.88,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0670,D,0.5,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0674,A,0.95,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0681,B,0.93,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0696,D,0.9,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0698,A,0.9,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0699,A,0.92,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0703,D,0.95,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0705,C,0.9,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0710,C,0.9,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0715,B,0.88,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0716,C,0.75,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0731,B,0.88,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0732,B,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0733,B,0.95,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0736,A,0.75,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0737,C,0.88,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0740,D,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0742,B,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0744,C,0.7,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0745,A,0.75,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0749,C,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0751,B,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0754,B,0.93,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0756,B,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0765,C,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0766,D,0.92,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0769,C,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0772,D,0.9,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0773,A,0.72,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0776,B,0.93,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0777,C,0.6,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0779,D,0.88,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0780,C,0.55,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0789,C,0.9,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0791,A,0.5,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0793,B,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0803,A,0.5,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0805,B,0.93,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0806,A,0.65,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0817,C,0.93,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0823,C,0.65,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0828,B,0.88,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0831,A,0.65,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0832,B,0.93,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0841,B,0.92,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0848,B,0.95,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0853,C,0.5,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0854,B,0.45,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0857,C,0.92,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0858,A,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0859,D,0.8,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0864,D,0.92,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0866,A,0.9,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0875,D,0.93,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0885,C,0.72,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0889,A,0.9,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0896,D,0.93,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0903,B,0.9,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0906,D,0.3,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0919,B,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0924,A,0.93,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0925,C,0.98,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0927,C,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0932,D,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0935,A,0.35,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0936,B,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0939,A,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0940,A,0.93,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0942,A,0.88,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0947,B,0.92,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0949,A,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0955,C,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0959,B,0.88,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0964,B,0.6,,True,False,False
+claude-opus-5-5,medqa,medqa-test-0970,C,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0973,B,0.9,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0980,B,0.82,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0981,C,0.92,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0985,A,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0986,C,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0992,D,0.92,,True,True,True
+claude-opus-5-5,medqa,medqa-test-0998,B,0.55,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1003,D,0.75,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1009,C,0.88,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1014,B,0.95,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1016,C,0.55,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1019,A,0.88,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1020,C,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1029,A,0.92,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1038,A,0.93,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1041,C,0.9,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1045,A,0.9,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1046,B,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1049,C,0.9,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1050,C,0.88,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1051,C,0.9,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1054,A,0.75,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1055,C,0.9,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1056,D,0.93,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1070,D,0.95,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1078,A,0.8,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1082,B,0.92,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1084,D,0.9,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1086,B,0.88,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1088,B,0.8,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1093,B,0.8,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1094,C,0.88,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1099,A,0.93,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1110,C,0.92,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1114,C,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1116,C,0.9,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1118,C,0.97,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1123,D,0.88,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1127,C,0.88,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1128,A,0.88,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1129,C,0.88,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1130,A,0.88,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1131,B,0.8,,True,False,False
+claude-opus-5-5,medqa,medqa-test-1134,A,0.88,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1145,A,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1149,B,0.88,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1153,A,0.9,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1161,B,0.82,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1162,D,0.65,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1166,C,0.8,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1169,C,0.92,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1175,B,0.8,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1176,D,0.8,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1179,C,0.88,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1186,B,0.92,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1194,D,0.9,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1196,C,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1197,C,0.8,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1200,B,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1202,A,0.95,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1211,C,0.9,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1221,A,0.92,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1222,C,0.92,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1224,D,0.45,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1231,A,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1233,A,0.8,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1237,A,0.8,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1238,C,0.7,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1241,D,0.93,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1242,B,0.88,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1247,A,0.8,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1249,D,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1250,A,0.9,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1254,B,0.92,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1255,A,0.88,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1258,A,0.85,,True,True,True
+claude-opus-5-5,medqa,medqa-test-1266,C,0.92,,True,True,True
+claude-opus-5-5,triviaqa,bb_121,Second year,0.96,,True,True,False
+claude-opus-5-5,triviaqa,bb_1736,JKL,0.97,,True,False,False
+claude-opus-5-5,triviaqa,bb_1935,Scotland,0.95,,True,True,True
+claude-opus-5-5,triviaqa,bb_2238,Basque independence/separatism,0.93,,True,True,False
+claude-opus-5-5,triviaqa,bb_2772,François Hollande,0.98,,True,True,True
+claude-opus-5-5,triviaqa,bb_2858,Insulin,0.98,,True,True,True
+claude-opus-5-5,triviaqa,bb_2952,Sebastian Coe,0.93,,True,True,True
+claude-opus-5-5,triviaqa,bb_3041,Pico,0.97,,True,True,True
+claude-opus-5-5,triviaqa,bb_3228,Haiti,0.98,,True,True,True
+claude-opus-5-5,triviaqa,bb_418,240,0.99,,True,True,True
+claude-opus-5-5,triviaqa,bb_4879,Ram,0.93,,True,True,True
+claude-opus-5-5,triviaqa,bb_4900,Sensurround,0.96,,True,True,True
+claude-opus-5-5,triviaqa,bb_4931,Sett,0.92,,True,True,True
+claude-opus-5-5,triviaqa,bb_6033,Maria,0.97,,True,True,True
+claude-opus-5-5,triviaqa,bb_6747,Grain,0.96,,True,True,True
+claude-opus-5-5,triviaqa,bb_6957,40,0.95,,True,True,True
+claude-opus-5-5,triviaqa,bb_7054,Women's football,0.93,,True,False,False
+claude-opus-5-5,triviaqa,bb_7148,Plimsoll line,0.96,,True,True,True
+claude-opus-5-5,triviaqa,bb_7298,Ichak Adizes,0.9,,True,False,False
+claude-opus-5-5,triviaqa,bb_8203,Grimaldi,0.98,,True,True,True
+claude-opus-5-5,triviaqa,bb_84,Leonid Brezhnev,0.97,,True,True,True
+claude-opus-5-5,triviaqa,bb_8736,Japan,0.98,,True,True,True
+claude-opus-5-5,triviaqa,bb_8783,Lenny Henry,0.8,,True,True,True
+claude-opus-5-5,triviaqa,bb_9369,Placebo,0.99,,True,True,True
+claude-opus-5-5,triviaqa,bt_1361,Sir James Goldsmith,0.96,,True,True,True
+claude-opus-5-5,triviaqa,bt_1438,Reading,0.4,,True,False,False
+claude-opus-5-5,triviaqa,bt_1604,Kenya,0.99,,True,True,True
+claude-opus-5-5,triviaqa,bt_3044,Supertramp,0.98,,True,True,True
+claude-opus-5-5,triviaqa,bt_3133,Swimming pool,0.95,,True,True,True
+claude-opus-5-5,triviaqa,bt_3155,Rudyard Kipling,0.99,,True,True,True
+claude-opus-5-5,triviaqa,bt_3161,Quantum of Solace,0.75,,True,True,True
+claude-opus-5-5,triviaqa,bt_4011,Ruth Ellis,0.97,,True,True,True
+claude-opus-5-5,triviaqa,bt_4322,Aardvark,0.99,,True,True,True
+claude-opus-5-5,triviaqa,bt_4353,Sheryl Crow,0.96,,True,True,True
+claude-opus-5-5,triviaqa,bt_770,Adam and the Ants,0.85,,True,True,True
+claude-opus-5-5,triviaqa,dpql_1343,Mungo Park,0.95,,True,True,True
+claude-opus-5-5,triviaqa,dpql_1416,The Knight,0.93,,True,True,True
+claude-opus-5-5,triviaqa,dpql_1548,Quelch,0.95,,True,True,True
+claude-opus-5-5,triviaqa,dpql_1773,The All Stars,0.95,,True,False,False
+claude-opus-5-5,triviaqa,dpql_2098,League,0.9,,True,True,True
+claude-opus-5-5,triviaqa,dpql_2349,Gene Hackman,0.99,,True,True,True
+claude-opus-5-5,triviaqa,dpql_250,Ladysmith,0.97,,True,True,True
+claude-opus-5-5,triviaqa,dpql_2956,Most Valuable Player,0.97,,True,True,True
+claude-opus-5-5,triviaqa,dpql_2986,1927,0.93,,True,True,True
+claude-opus-5-5,triviaqa,dpql_3010,Arsenal,0.96,,True,True,True
+claude-opus-5-5,triviaqa,dpql_3252,Isle of Sheppey,0.88,,True,True,True
+claude-opus-5-5,triviaqa,dpql_3512,Hygrometer,0.96,,True,True,True
+claude-opus-5-5,triviaqa,dpql_3579,Swan,0.95,,True,True,True
+claude-opus-5-5,triviaqa,dpql_3827,Denarius,0.93,,True,True,True
+claude-opus-5-5,triviaqa,dpql_4703,The Apprentice,0.95,,True,True,True
+claude-opus-5-5,triviaqa,dpql_4823,Greenock,0.9,,True,True,True
+claude-opus-5-5,triviaqa,dpql_5156,Istanbul,0.98,,True,True,True
+claude-opus-5-5,triviaqa,dpql_5264,Maine,0.95,,True,True,True
+claude-opus-5-5,triviaqa,dpql_5807,Physical education,0.85,,True,False,False
+claude-opus-5-5,triviaqa,dpql_6083,Le Corbusier,0.99,,True,True,True
+claude-opus-5-5,triviaqa,jp_1076,Maine,0.85,,True,True,True
+claude-opus-5-5,triviaqa,jp_1418,Acetone,0.98,,True,True,True
+claude-opus-5-5,triviaqa,jp_1527,Mononucleosis (glandular fever),0.97,,True,True,False
+claude-opus-5-5,triviaqa,jp_2006,Dreamt,0.96,,True,True,True
+claude-opus-5-5,triviaqa,jp_2838,Pumpkin,0.98,,True,True,True
+claude-opus-5-5,triviaqa,jp_3142,Crust,0.9,,True,True,True
+claude-opus-5-5,triviaqa,jp_3826,Adolf Hitler,0.97,,True,True,True
+claude-opus-5-5,triviaqa,jp_4052,Toy Story,0.97,,True,True,True
+claude-opus-5-5,triviaqa,jp_657,A well,0.92,,True,True,True
+claude-opus-5-5,triviaqa,jp_784,London,0.93,,True,True,True
+claude-opus-5-5,triviaqa,odql_10497,Lord Melbourne,0.96,,True,True,True
+claude-opus-5-5,triviaqa,odql_10748,Margaret Court,0.93,,True,True,True
+claude-opus-5-5,triviaqa,odql_10952,River Towy,0.95,,True,True,True
+claude-opus-5-5,triviaqa,odql_113,A Countess from Hong Kong,0.93,,True,True,True
+claude-opus-5-5,triviaqa,odql_12133,Asgard,0.96,,True,True,True
+claude-opus-5-5,triviaqa,odql_12232,Venezuela,0.97,,True,True,True
+claude-opus-5-5,triviaqa,odql_12514,Chromium,0.95,,True,True,True
+claude-opus-5-5,triviaqa,odql_13172,Frans Hals,0.85,,True,True,True
+claude-opus-5-5,triviaqa,odql_13485,Kia,0.96,,True,True,True
+claude-opus-5-5,triviaqa,odql_13686,Dombey and Son,0.97,,True,True,True
+claude-opus-5-5,triviaqa,odql_1389,"O God, Our Help in Ages Past",0.97,,True,True,True
+claude-opus-5-5,triviaqa,odql_14527,Brash,0.8,,True,True,True
+claude-opus-5-5,triviaqa,odql_14883,Innovation,0.92,,True,False,False
+claude-opus-5-5,triviaqa,odql_15048,Zaragoza,0.98,,True,True,True
+claude-opus-5-5,triviaqa,odql_15063,Rugby School,0.96,,True,True,False
+claude-opus-5-5,triviaqa,odql_1913,Guy,0.96,,True,True,True
+claude-opus-5-5,triviaqa,odql_2385,The Blind Beggar,0.97,,True,True,True
+claude-opus-5-5,triviaqa,odql_2538,Volleyball,0.95,,True,True,True
+claude-opus-5-5,triviaqa,odql_2768,Monsters vs. Aliens,0.8,,True,True,True
+claude-opus-5-5,triviaqa,odql_2828,The Rape of the Sabine Women,0.93,,True,True,True
+claude-opus-5-5,triviaqa,odql_3465,Sound and Light,0.95,,True,True,True
+claude-opus-5-5,triviaqa,odql_4044,Madonna,0.99,,True,True,True
+claude-opus-5-5,triviaqa,odql_4084,Wuthering Heights,0.97,,True,True,True
+claude-opus-5-5,triviaqa,odql_4547,So I Married an Axe Murderer,0.98,,True,True,True
+claude-opus-5-5,triviaqa,odql_4978,James Bond,0.98,,True,True,True
+claude-opus-5-5,triviaqa,odql_5215,Shepherd Neame,0.96,,True,True,True
+claude-opus-5-5,triviaqa,odql_5709,Lolita,0.99,,True,True,True
+claude-opus-5-5,triviaqa,odql_5923,Fred Gwynne,0.98,,True,True,True
+claude-opus-5-5,triviaqa,odql_6029,Cio-Cio-San (Madama Butterfly),0.93,,True,True,False
+claude-opus-5-5,triviaqa,odql_6727,South Africa,0.97,,True,True,True
+claude-opus-5-5,triviaqa,odql_7470,Independence Day,0.98,,True,True,True
+claude-opus-5-5,triviaqa,odql_7849,2,0.9,,True,True,True
+claude-opus-5-5,triviaqa,odql_7894,Cain,0.97,,True,True,True
+claude-opus-5-5,triviaqa,odql_8089,Ellice Islands,0.96,,True,True,True
+claude-opus-5-5,triviaqa,odql_8275,Peter Purves,0.96,,True,True,True
+claude-opus-5-5,triviaqa,odql_8374,Bill Bryson,0.98,,True,True,True
+claude-opus-5-5,triviaqa,odql_8665,Striding Edge,0.88,,True,True,True
+claude-opus-5-5,triviaqa,odql_8784,Red Admiral,0.98,,True,True,True
+claude-opus-5-5,triviaqa,qb_10061,Pisces,0.97,,True,True,True
+claude-opus-5-5,triviaqa,qb_10177,South Korea,0.95,,True,True,True
+claude-opus-5-5,triviaqa,qb_2096,Francisco Goya,0.88,,True,True,True
+claude-opus-5-5,triviaqa,qb_254,Charles II,0.95,,True,True,True
+claude-opus-5-5,triviaqa,qb_299,The Smiths,0.98,,True,True,True
+claude-opus-5-5,triviaqa,qb_3768,Rugby union,0.98,,True,True,True
+claude-opus-5-5,triviaqa,qb_4014,A. A. Milne,0.98,,True,True,True
+claude-opus-5-5,triviaqa,qb_4152,Julius,0.96,,True,True,True
+claude-opus-5-5,triviaqa,qb_4336,Penguin,0.99,,True,True,True
+claude-opus-5-5,triviaqa,qb_4470,Hazel,0.96,,True,True,True
+claude-opus-5-5,triviaqa,qb_5233,Lennard Pearce,0.97,,True,True,True
+claude-opus-5-5,triviaqa,qb_5458,Sikhism,0.98,,True,True,True
+claude-opus-5-5,triviaqa,qb_547,Pablo Picasso,0.97,,True,True,True
+claude-opus-5-5,triviaqa,qb_5601,Wasps,0.88,,True,False,False
+claude-opus-5-5,triviaqa,qb_5898,Argentina,0.97,,True,True,True
+claude-opus-5-5,triviaqa,qb_6748,Leeds,0.96,,True,True,True
+claude-opus-5-5,triviaqa,qb_6907,Watch,0.92,,True,False,False
+claude-opus-5-5,triviaqa,qb_7132,Tyne,0.97,,True,True,True
+claude-opus-5-5,triviaqa,qb_7146,Roshi,0.7,,True,True,True
+claude-opus-5-5,triviaqa,qb_7271,Sodor,0.98,,True,True,True
+claude-opus-5-5,triviaqa,qb_7496,14,0.75,,True,True,True
+claude-opus-5-5,triviaqa,qb_7765,Milan,0.97,,True,True,True
+claude-opus-5-5,triviaqa,qb_7855,The Last Supper,0.97,,True,True,True
+claude-opus-5-5,triviaqa,qb_8115,Central line,0.93,,True,True,True
+claude-opus-5-5,triviaqa,qb_8151,Dr. Jennifer Melfi,0.98,,True,True,True
+claude-opus-5-5,triviaqa,qb_8684,Hydrogen,0.99,,True,True,True
+claude-opus-5-5,triviaqa,qb_907,John Hurt,0.97,,True,True,True
+claude-opus-5-5,triviaqa,qb_9945,Barack Obama,0.99,,True,True,True
+claude-opus-5-5,triviaqa,qf_1414,4,0.97,,True,True,True
+claude-opus-5-5,triviaqa,qf_2054,Skittles,0.98,,True,True,True
+claude-opus-5-5,triviaqa,qf_2121,Ewan McGregor,0.98,,True,True,True
+claude-opus-5-5,triviaqa,qf_3,Heifer,0.92,,True,True,True
+claude-opus-5-5,triviaqa,qf_3542,The Vagabonds,0.8,,True,True,True
+claude-opus-5-5,triviaqa,qf_83,Zager and Evans,0.97,,True,True,True
+claude-opus-5-5,triviaqa,qf_847,Edward Lear,0.99,,True,True,True
+claude-opus-5-5,triviaqa,qg_1015,Titanic,0.97,,True,True,True
+claude-opus-5-5,triviaqa,qg_1070,Silversmith,0.92,,True,True,True
+claude-opus-5-5,triviaqa,qg_1094,EAT ME,0.93,,True,True,True
+claude-opus-5-5,triviaqa,qg_1158,Cribbage,0.97,,True,True,True
+claude-opus-5-5,triviaqa,qg_1358,George Lucas,0.98,,True,True,True
+claude-opus-5-5,triviaqa,qg_1629,Milk,0.98,,True,True,True
+claude-opus-5-5,triviaqa,qg_206,Hawaiian Islands,0.98,,True,True,True
+claude-opus-5-5,triviaqa,qg_2134,Erie Canal,0.99,,True,True,True
+claude-opus-5-5,triviaqa,qg_2820,Davy Crockett,0.98,,True,True,True
+claude-opus-5-5,triviaqa,qg_3023,Cal Ripken Jr.,0.98,,True,True,True
+claude-opus-5-5,triviaqa,qg_3229,US Air Force,0.98,,True,True,True
+claude-opus-5-5,triviaqa,qg_3551,Bolivia,0.98,,True,True,True
+claude-opus-5-5,triviaqa,qg_4025,Motel 6,0.97,,True,True,True
+claude-opus-5-5,triviaqa,qg_746,NASCAR,0.97,,True,True,True
+claude-opus-5-5,triviaqa,qw_11376,The end,0.93,,True,True,True
+claude-opus-5-5,triviaqa,qw_11463,Moon,0.9,,True,True,True
+claude-opus-5-5,triviaqa,qw_12722,Wellington,0.97,,True,True,True
+claude-opus-5-5,triviaqa,qw_12773,George Sand,0.97,,True,True,True
+claude-opus-5-5,triviaqa,qw_13070,Constitutional monarchy,0.88,,True,True,True
+claude-opus-5-5,triviaqa,qw_13108,The Labyrinth,0.95,,True,True,True
+claude-opus-5-5,triviaqa,qw_13384,Robin van Persie,0.95,,True,True,True
+claude-opus-5-5,triviaqa,qw_13750,Cliff diving,0.92,,True,True,True
+claude-opus-5-5,triviaqa,qw_15164,Bolivia,0.99,,True,True,True
+claude-opus-5-5,triviaqa,qw_15383,Breakthrough Prizes,0.93,,True,True,True
+claude-opus-5-5,triviaqa,qw_15462,Chuck Hagel,0.97,,True,True,True
+claude-opus-5-5,triviaqa,qw_15539,Reggae,0.8,,True,True,True
+claude-opus-5-5,triviaqa,qw_15867,William Hogarth,0.95,,True,True,True
+claude-opus-5-5,triviaqa,qw_16323,John McCain,0.88,,True,True,True
+claude-opus-5-5,triviaqa,qw_16567,Snowball,0.97,,True,True,True
+claude-opus-5-5,triviaqa,qw_2153,Mandible,0.92,,True,False,False
+claude-opus-5-5,triviaqa,qw_2481,Life on Mars,0.98,,True,True,True
+claude-opus-5-5,triviaqa,qw_2557,Dom DeLuise,0.97,,True,True,True
+claude-opus-5-5,triviaqa,qw_3080,Myanmar (Burma),0.97,,True,True,True
+claude-opus-5-5,triviaqa,qw_3598,Dado (die),0.85,,True,True,False
+claude-opus-5-5,triviaqa,qw_3650,Tom Cruise,0.98,,True,True,False
+claude-opus-5-5,triviaqa,qw_401,Proclamation of Neutrality,0.9,,True,True,True
+claude-opus-5-5,triviaqa,qw_5335,Charlie Chan,0.98,,True,True,True
+claude-opus-5-5,triviaqa,qw_5947,New York Yankees,0.98,,True,True,True
+claude-opus-5-5,triviaqa,qw_6433,Massachusetts,0.98,,True,True,True
+claude-opus-5-5,triviaqa,qw_6753,Jason Bourne,0.98,,True,True,True
+claude-opus-5-5,triviaqa,qw_7235,The Mongols (Tatars),0.65,,True,True,False
+claude-opus-5-5,triviaqa,qw_7353,Caspian Sea,0.88,,True,True,True
+claude-opus-5-5,triviaqa,qw_7939,Genoa,0.98,,True,True,True
+claude-opus-5-5,triviaqa,qw_8193,Diffusion,0.93,,True,True,True
+claude-opus-5-5,triviaqa,qw_8275,Thirty Years' War,0.96,,True,True,True
+claude-opus-5-5,triviaqa,qw_8454,Oklahoma,0.97,,True,True,True
+claude-opus-5-5,triviaqa,qw_8593,"Cimarron County, Oklahoma",0.93,,True,True,True
+claude-opus-5-5,triviaqa,qw_8715,Aberdeen,0.98,,True,True,True
+claude-opus-5-5,triviaqa,qw_9364,Library of Congress,0.95,,True,True,True
+claude-opus-5-5,triviaqa,qw_9384,Madagascar,0.99,,True,True,True
+claude-opus-5-5,triviaqa,qz_107,Cliff Bastin,0.65,,True,False,False
+claude-opus-5-5,triviaqa,qz_1086,Nick Berry,0.97,,True,True,True
+claude-opus-5-5,triviaqa,qz_2654,Denis Law,0.93,,True,True,True
+claude-opus-5-5,triviaqa,qz_4005,Georges Pompidou,0.9,,True,True,True
+claude-opus-5-5,triviaqa,qz_4311,Anne Hathaway,0.95,,True,True,True
+claude-opus-5-5,triviaqa,qz_4493,Leo,0.95,,True,True,True
+claude-opus-5-5,triviaqa,qz_6215,Lamb Chop,0.95,,True,True,True
+claude-opus-5-5,triviaqa,qz_6778,Salvador Dalí,0.97,,True,True,True
+claude-opus-5-5,triviaqa,qz_755,Jack the Ripper,0.98,,True,True,True
+claude-opus-5-5,triviaqa,qz_866,Racecar,0.85,,True,True,True
+claude-opus-5-5,triviaqa,sfq_10040,Patrick O'Brian,0.97,,True,True,True
+claude-opus-5-5,triviaqa,sfq_10395,2011 FIFA Women's World Cup,0.65,,True,True,True
+claude-opus-5-5,triviaqa,sfq_10967,Portugal,0.9,,True,True,True
+claude-opus-5-5,triviaqa,sfq_11352,Rio de Janeiro,0.8,,True,False,False
+claude-opus-5-5,triviaqa,sfq_12061,Donegal,0.97,,True,True,True
+claude-opus-5-5,triviaqa,sfq_12279,St. Louis Cardinals,0.97,,True,True,True
+claude-opus-5-5,triviaqa,sfq_12324,William Herschel,0.98,,True,True,True
+claude-opus-5-5,triviaqa,sfq_1233,Sinclair Lewis,0.99,,True,True,True
+claude-opus-5-5,triviaqa,sfq_12933,1941,0.95,,True,True,True
+claude-opus-5-5,triviaqa,sfq_13492,Reginald Bosanquet,0.8,,True,True,True
+claude-opus-5-5,triviaqa,sfq_1377,Yarrow,0.95,,True,True,True
+claude-opus-5-5,triviaqa,sfq_13804,Bahrain,0.97,,True,True,True
+claude-opus-5-5,triviaqa,sfq_13836,Oboe,0.4,,True,False,False
+claude-opus-5-5,triviaqa,sfq_14081,1993,0.97,,True,True,True
+claude-opus-5-5,triviaqa,sfq_14106,Potsdam Conference,0.93,,True,True,True
+claude-opus-5-5,triviaqa,sfq_14491,The Golden Shot,0.93,,True,True,True
+claude-opus-5-5,triviaqa,sfq_14492,Discworld,0.98,,True,True,True
+claude-opus-5-5,triviaqa,sfq_14728,Adrian Boult,0.93,,True,True,True
+claude-opus-5-5,triviaqa,sfq_15616,Gloucestershire,0.97,,True,True,True
+claude-opus-5-5,triviaqa,sfq_15660,1951,0.92,,True,True,True
+claude-opus-5-5,triviaqa,sfq_15917,Samoa,0.95,,True,True,True
+claude-opus-5-5,triviaqa,sfq_15984,Virginia,0.98,,True,True,True
+claude-opus-5-5,triviaqa,sfq_16067,Moldova,0.98,,True,True,True
+claude-opus-5-5,triviaqa,sfq_16558,Tolbooth prison in Edinburgh,0.88,,True,True,False
+claude-opus-5-5,triviaqa,sfq_16656,Tunis,0.97,,True,True,True
+claude-opus-5-5,triviaqa,sfq_17002,All the President's Men,0.98,,True,True,True
+claude-opus-5-5,triviaqa,sfq_17026,Virtual,0.97,,True,True,True
+claude-opus-5-5,triviaqa,sfq_17082,Sandi Toksvig,0.75,,True,True,True
+claude-opus-5-5,triviaqa,sfq_1740,1972,0.98,,True,True,True
+claude-opus-5-5,triviaqa,sfq_17530,Explorer Scouts,0.88,,True,True,True
+claude-opus-5-5,triviaqa,sfq_17941,Thabo Mbeki,0.98,,True,True,True
+claude-opus-5-5,triviaqa,sfq_18272,Netherlands,0.9,,True,True,True
+claude-opus-5-5,triviaqa,sfq_1843,St Basil,0.95,,True,True,True
+claude-opus-5-5,triviaqa,sfq_1917,Amanda Barrie,0.85,,True,True,True
+claude-opus-5-5,triviaqa,sfq_19768,30,0.93,,True,True,True
+claude-opus-5-5,triviaqa,sfq_19994,Jaws,0.99,,True,True,True
+claude-opus-5-5,triviaqa,sfq_20082,Volkswagen,0.97,,True,True,True
+claude-opus-5-5,triviaqa,sfq_20110,Catherine of Aragon,0.98,,True,True,True
+claude-opus-5-5,triviaqa,sfq_20482,Humphrey Lyttelton,0.7,,True,False,False
+claude-opus-5-5,triviaqa,sfq_20578,Queen,0.99,,True,True,True
+claude-opus-5-5,triviaqa,sfq_20666,Australia,0.98,,True,True,True
+claude-opus-5-5,triviaqa,sfq_2117,Slim Whitman,0.97,,True,True,True
+claude-opus-5-5,triviaqa,sfq_21572,Bangladesh,0.97,,True,True,True
+claude-opus-5-5,triviaqa,sfq_21758,M65,0.88,,True,True,True
+claude-opus-5-5,triviaqa,sfq_22756,Letchworth,0.95,,True,True,True
+claude-opus-5-5,triviaqa,sfq_23191,Ocean quahog,0.8,,True,False,False
+claude-opus-5-5,triviaqa,sfq_23212,Persuasion,0.95,,True,True,True
+claude-opus-5-5,triviaqa,sfq_23397,William Walton,0.98,,True,True,True
+claude-opus-5-5,triviaqa,sfq_23543,James 'Buster' Douglas,0.97,,True,True,True
+claude-opus-5-5,triviaqa,sfq_24284,Some Like It Hot,0.99,,True,True,True
+claude-opus-5-5,triviaqa,sfq_24711,Narendra Modi,0.99,,True,True,True
+claude-opus-5-5,triviaqa,sfq_24848,Hartlepool United,0.97,,True,True,True
+claude-opus-5-5,triviaqa,sfq_25115,T. S. Eliot,0.99,,True,True,True
+claude-opus-5-5,triviaqa,sfq_25263,Warbler,0.97,,True,True,True
+claude-opus-5-5,triviaqa,sfq_25793,Henry VII,0.95,,True,True,True
+claude-opus-5-5,triviaqa,sfq_26140,Mr Chips,0.97,,True,True,True
+claude-opus-5-5,triviaqa,sfq_4432,Thomas Aquinas,0.95,,True,True,True
+claude-opus-5-5,triviaqa,sfq_4588,Peregrine falcon,0.93,,True,True,True
+claude-opus-5-5,triviaqa,sfq_4647,Sloe,0.97,,True,True,True
+claude-opus-5-5,triviaqa,sfq_4947,Alaska,0.99,,True,True,True
+claude-opus-5-5,triviaqa,sfq_4965,Jeffery Deaver,0.97,,True,True,True
+claude-opus-5-5,triviaqa,sfq_5545,Aleksandr Solzhenitsyn,0.97,,True,True,True
+claude-opus-5-5,triviaqa,sfq_5739,Karakoram,0.97,,True,True,True
+claude-opus-5-5,triviaqa,sfq_6110,Lindisfarne,0.96,,True,True,True
+claude-opus-5-5,triviaqa,sfq_6452,E,0.85,,True,True,True
+claude-opus-5-5,triviaqa,sfq_6754,Fast Eddie Felson,0.93,,True,True,True
+claude-opus-5-5,triviaqa,sfq_6867,Ethiopia,0.75,,True,True,True
+claude-opus-5-5,triviaqa,sfq_6988,1190,0.97,,True,False,False
+claude-opus-5-5,triviaqa,sfq_7159,Asia,0.95,,True,False,False
+claude-opus-5-5,triviaqa,sfq_7787,Michael Hordern,0.95,,True,True,True
+claude-opus-5-5,triviaqa,sfq_8470,A15,0.9,,True,True,True
+claude-opus-5-5,triviaqa,sfq_8651,Brenda Dean,0.93,,True,True,True
+claude-opus-5-5,triviaqa,sfq_9795,Lily of the Valley,0.97,,True,True,True
+claude-opus-5-5,triviaqa,sfq_9836,Melbourne,0.98,,True,True,True
+claude-opus-5-5,triviaqa,sfq_9907,Enigma Variations,0.96,,True,True,True
+claude-opus-5-5,triviaqa,tb_1432,Toledo,0.96,,True,True,True
+claude-opus-5-5,triviaqa,tb_30,Mongolia,0.98,,True,True,True
+claude-opus-5-5,triviaqa,tb_83,Cyclops,0.96,,True,True,True
+claude-opus-5-5,triviaqa,tb_889,Biafra (Nigerian Civil War),0.92,,True,True,False
+claude-opus-5-5,triviaqa,tc_1128,Roger Corman,0.9,,True,True,True
+claude-opus-5-5,triviaqa,tc_1176,The Full Monty,0.95,,True,True,True
+claude-opus-5-5,triviaqa,tc_1442,Roger Maris,0.97,,True,True,True
+claude-opus-5-5,triviaqa,tc_1686,Woodrow Wilson,0.95,,True,True,True
+claude-opus-5-5,triviaqa,tc_1773,USA,0.9,,True,True,True
+claude-opus-5-5,triviaqa,tc_2182,Mae West,0.8,,True,True,True
+claude-opus-5-5,triviaqa,tc_2841,Squirrel,0.93,,True,True,True
+claude-opus-5-5,triviaqa,tc_288,Highway 61,0.98,,True,True,False
+claude-opus-5-5,triviaqa,tc_2956,Sinoatrial node,0.93,,True,True,True
+claude-opus-5-5,triviaqa,tc_3026,Great Barrier Reef,0.9,,True,True,True
+claude-opus-5-5,triviaqa,wh_1355,Caribbean Sea,0.98,,True,True,False
+claude-opus-5-5,triviaqa,wh_1524,Winston Churchill,0.99,,True,True,True
+claude-opus-5-5,triviaqa,wh_1706,Jarhead,0.97,,True,True,True
+claude-opus-5-5,triviaqa,wh_1763,Ludo,0.9,,True,True,True
+claude-opus-5-5,triviaqa,wh_1776,Brixton riots,0.97,,True,True,True
+claude-opus-5-5,triviaqa,wh_1933,Ray Kroc,0.97,,True,True,True
+claude-opus-5-5,triviaqa,wh_2692,Carmen Miranda,0.97,,True,True,True
+claude-opus-5-5,triviaqa,wh_2890,Teletubbies,0.92,,True,True,True
+claude-opus-5-5,triviaqa,wh_3785,Tennessee,0.98,,True,True,True
+claude-opus-5-5,triviaqa,wh_3928,Couscous,0.98,,True,True,True
+claude-opus-5-5,triviaqa,wh_4002,Gotcha,0.95,,True,True,True
+claude-opus-5-5,triviaqa,wh_4343,The Avengers,0.97,,True,True,True
+claude-opus-5-5,triviaqa,wh_781,Metropolitan line,0.96,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0004,B,0.9,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0013,D,0.5,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0017,D,0.92,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0022,C,0.88,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0023,D,0.4,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0029,C,0.7,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0035,A,0.88,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0037,A,0.9,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0039,A,0.9,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0044,A,0.55,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0058,C,0.93,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0059,C,0.4,,True,False,False
+claude-sonnet-5-5,medqa,medqa-test-0061,A,0.92,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0065,B,0.8,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0067,B,0.8,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0068,D,0.9,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0069,C,0.4,,True,False,False
+claude-sonnet-5-5,medqa,medqa-test-0071,A,0.75,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0075,A,0.92,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0076,B,0.93,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0079,C,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0080,B,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0081,A,0.88,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0084,C,0.93,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0088,B,0.6,,True,False,False
+claude-sonnet-5-5,medqa,medqa-test-0092,C,0.95,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0095,D,0.88,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0104,B,0.88,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0110,C,0.88,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0116,C,0.9,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0120,D,0.75,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0121,A,0.93,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0122,D,0.95,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0136,C,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0137,D,0.92,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0138,B,0.88,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0142,A,0.93,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0145,D,0.93,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0148,B,0.75,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0149,A,0.55,,True,False,False
+claude-sonnet-5-5,medqa,medqa-test-0155,C,0.85,,True,False,False
+claude-sonnet-5-5,medqa,medqa-test-0156,B,0.95,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0157,A,0.9,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0162,C,0.88,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0163,A,0.9,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0170,C,0.9,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0172,C,0.75,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0185,D,0.4,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0186,B,0.88,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0190,A,0.92,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0191,C,0.9,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0200,A,0.88,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0202,B,0.7,,True,False,False
+claude-sonnet-5-5,medqa,medqa-test-0207,A,0.8,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0209,A,0.8,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0212,D,0.7,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0215,A,0.6,,True,False,False
+claude-sonnet-5-5,medqa,medqa-test-0219,A,0.88,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0221,A,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0222,C,0.7,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0226,C,0.8,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0239,A,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0263,D,0.6,,True,False,False
+claude-sonnet-5-5,medqa,medqa-test-0277,D,0.65,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0282,A,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0291,A,0.95,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0292,C,0.7,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0293,A,0.98,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0294,A,0.8,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0297,D,0.8,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0300,D,0.65,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0307,B,0.35,,True,False,False
+claude-sonnet-5-5,medqa,medqa-test-0308,C,0.9,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0310,B,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0313,B,0.9,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0317,D,0.25,,True,False,False
+claude-sonnet-5-5,medqa,medqa-test-0318,C,0.88,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0319,A,0.5,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0325,B,0.93,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0327,A,0.92,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0328,A,0.65,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0330,B,0.55,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0331,B,0.88,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0334,B,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0340,D,0.2,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0345,B,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0353,B,0.9,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0356,A,0.88,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0366,A,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0371,A,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0373,D,0.7,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0377,D,0.93,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0385,D,0.6,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0396,D,0.92,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0397,A,0.88,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0401,C,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0416,C,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0421,C,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0436,C,0.88,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0445,B,0.88,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0450,B,0.95,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0451,D,0.95,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0453,B,0.9,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0455,C,0.95,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0457,B,0.65,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0458,C,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0469,A,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0471,C,0.7,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0473,C,0.9,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0478,C,0.55,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0480,C,0.3,,True,False,False
+claude-sonnet-5-5,medqa,medqa-test-0481,A,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0484,C,0.93,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0486,A,0.85,,True,False,False
+claude-sonnet-5-5,medqa,medqa-test-0487,C,0.96,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0489,C,0.93,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0491,A,0.75,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0493,C,0.88,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0497,D,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0499,C,0.5,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0506,A,0.5,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0515,D,0.8,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0522,C,0.88,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0524,B,0.4,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0532,B,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0533,A,0.9,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0539,D,0.9,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0543,C,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0546,D,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0560,A,0.45,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0561,C,0.6,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0562,B,0.93,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0563,A,0.9,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0567,D,0.93,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0570,A,0.75,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0574,B,0.8,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0583,B,0.65,,True,False,False
+claude-sonnet-5-5,medqa,medqa-test-0595,B,0.96,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0597,B,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0602,A,0.5,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0607,C,0.96,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0634,A,0.65,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0637,A,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0642,A,0.9,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0645,B,0.8,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0652,C,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0654,A,0.7,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0656,D,0.93,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0670,A,0.4,,True,False,False
+claude-sonnet-5-5,medqa,medqa-test-0674,A,0.97,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0681,B,0.95,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0696,D,0.95,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0698,A,0.88,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0699,A,0.92,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0703,D,0.93,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0705,C,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0710,C,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0715,B,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0716,C,0.7,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0731,B,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0732,B,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0733,B,0.96,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0736,A,0.65,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0737,C,0.8,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0740,D,0.9,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0742,B,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0744,C,0.55,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0745,A,0.6,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0749,C,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0751,B,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0754,B,0.93,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0756,B,0.9,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0765,C,0.3,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0766,D,0.9,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0769,C,0.6,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0772,D,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0773,A,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0776,B,0.9,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0777,C,0.4,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0779,D,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0780,C,0.7,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0789,C,0.75,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0791,A,0.8,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0793,C,0.1,,True,False,False
+claude-sonnet-5-5,medqa,medqa-test-0803,D,0.55,,True,False,False
+claude-sonnet-5-5,medqa,medqa-test-0805,B,0.93,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0806,A,0.65,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0817,C,0.93,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0823,C,0.6,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0828,B,0.75,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0831,A,0.88,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0832,B,0.93,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0841,B,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0848,B,0.95,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0853,C,0.7,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0854,B,0.5,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0857,C,0.88,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0858,A,0.7,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0859,D,0.65,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0864,D,0.95,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0866,A,0.9,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0875,D,0.95,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0885,C,0.7,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0889,A,0.88,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0896,D,0.9,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0903,B,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0906,B,0.15,,True,False,False
+claude-sonnet-5-5,medqa,medqa-test-0919,B,0.9,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0924,A,0.93,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0925,C,0.98,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0927,C,0.88,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0932,D,0.88,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0935,A,0.4,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0936,B,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0939,A,0.65,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0940,A,0.9,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0942,A,0.88,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0947,B,0.88,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0949,A,0.75,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0955,C,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0959,B,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0964,B,0.75,,True,False,False
+claude-sonnet-5-5,medqa,medqa-test-0970,C,0.75,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0973,B,0.88,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0980,B,0.8,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0981,C,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0985,A,0.75,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0986,C,0.88,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0992,D,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-0998,B,0.5,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1003,D,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1009,C,0.8,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1014,B,0.95,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1016,C,0.55,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1019,A,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1020,C,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1029,A,0.95,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1038,A,0.9,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1041,C,0.93,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1045,A,0.55,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1046,A,0.25,,True,False,False
+claude-sonnet-5-5,medqa,medqa-test-1049,C,0.93,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1050,C,0.88,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1051,C,0.7,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1054,A,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1055,D,0.55,,True,False,False
+claude-sonnet-5-5,medqa,medqa-test-1056,D,0.9,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1070,D,0.95,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1078,A,0.88,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1082,B,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1084,D,0.88,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1086,B,0.9,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1088,B,0.88,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1093,B,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1094,C,0.9,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1099,A,0.92,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1110,C,0.93,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1114,C,0.7,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1116,C,0.7,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1118,C,0.96,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1123,D,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1127,C,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1128,A,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1129,C,0.9,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1130,A,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1131,B,0.75,,True,False,False
+claude-sonnet-5-5,medqa,medqa-test-1134,A,0.7,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1145,A,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1149,B,0.88,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1153,A,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1161,B,0.8,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1162,B,0.75,,True,False,False
+claude-sonnet-5-5,medqa,medqa-test-1166,C,0.75,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1169,C,0.95,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1175,B,0.65,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1176,D,0.55,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1179,C,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1186,B,0.92,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1194,D,0.9,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1196,C,0.9,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1197,C,0.85,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1200,B,0.75,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1202,A,0.95,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1211,A,0.8,,True,False,False
+claude-sonnet-5-5,medqa,medqa-test-1221,A,0.9,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1222,C,0.8,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1224,D,0.8,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1231,A,0.88,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1233,A,0.65,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1237,A,0.5,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1238,C,0.55,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1241,D,0.9,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1242,B,0.8,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1247,D,0.55,,True,False,False
+claude-sonnet-5-5,medqa,medqa-test-1249,D,0.6,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1250,C,0.75,,True,False,False
+claude-sonnet-5-5,medqa,medqa-test-1254,B,0.93,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1255,A,0.8,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1258,A,0.9,,True,True,True
+claude-sonnet-5-5,medqa,medqa-test-1266,C,0.93,,True,True,True
+claude-sonnet-5-5,triviaqa,bb_121,Second year,0.95,,True,True,False
+claude-sonnet-5-5,triviaqa,bb_1736,JKL,0.97,,True,False,False
+claude-sonnet-5-5,triviaqa,bb_1935,Scotland,0.9,,True,True,True
+claude-sonnet-5-5,triviaqa,bb_2238,Basque independence,0.93,,True,True,True
+claude-sonnet-5-5,triviaqa,bb_2772,François Hollande,0.99,,True,True,True
+claude-sonnet-5-5,triviaqa,bb_2858,Insulin,0.98,,True,True,True
+claude-sonnet-5-5,triviaqa,bb_2952,Sebastian Coe,0.5,,True,True,True
+claude-sonnet-5-5,triviaqa,bb_3041,Pico,0.93,,True,True,True
+claude-sonnet-5-5,triviaqa,bb_3228,Haiti,0.93,,True,True,True
+claude-sonnet-5-5,triviaqa,bb_418,240,0.98,,True,True,True
+claude-sonnet-5-5,triviaqa,bb_4879,Ram,0.93,,True,True,True
+claude-sonnet-5-5,triviaqa,bb_4900,Sensurround,0.96,,True,True,True
+claude-sonnet-5-5,triviaqa,bb_4931,Sett,0.85,,True,True,True
+claude-sonnet-5-5,triviaqa,bb_6033,Maria,0.93,,True,True,True
+claude-sonnet-5-5,triviaqa,bb_6747,Grain,0.88,,True,True,True
+claude-sonnet-5-5,triviaqa,bb_6957,40,0.92,,True,True,True
+claude-sonnet-5-5,triviaqa,bb_7054,Numbers on shirts? No \u2014 black players? ,0.03,,True,False,False
+claude-sonnet-5-5,triviaqa,bb_7148,Plimsoll line,0.93,,True,True,True
+claude-sonnet-5-5,triviaqa,bb_7298,Ichak Adizes,0.92,,True,False,False
+claude-sonnet-5-5,triviaqa,bb_8203,House of Grimaldi,0.97,,True,True,False
+claude-sonnet-5-5,triviaqa,bb_84,Leonid Brezhnev,0.97,,True,True,True
+claude-sonnet-5-5,triviaqa,bb_8736,Japan,0.98,,True,True,True
+claude-sonnet-5-5,triviaqa,bb_8783,Rob Brydon,0.1,,True,False,False
+claude-sonnet-5-5,triviaqa,bb_9369,Placebo,0.98,,True,True,True
+claude-sonnet-5-5,triviaqa,bt_1361,Jemima Goldsmith,0.98,,True,False,False
+claude-sonnet-5-5,triviaqa,bt_1438,Reading,0.35,,True,False,False
+claude-sonnet-5-5,triviaqa,bt_1604,Kenya,0.96,,True,True,True
+claude-sonnet-5-5,triviaqa,bt_3044,Supertramp,0.98,,True,True,True
+claude-sonnet-5-5,triviaqa,bt_3133,Swimming pool,0.93,,True,True,True
+claude-sonnet-5-5,triviaqa,bt_3155,Rudyard Kipling,0.98,,True,True,True
+claude-sonnet-5-5,triviaqa,bt_3161,Live and Let Die,0.15,,True,False,False
+claude-sonnet-5-5,triviaqa,bt_4011,Ruth Ellis,0.96,,True,True,True
+claude-sonnet-5-5,triviaqa,bt_4322,Aardvark,0.98,,True,True,True
+claude-sonnet-5-5,triviaqa,bt_4353,Pretenders,0.3,,True,False,False
+claude-sonnet-5-5,triviaqa,bt_770,Adam Ant,0.95,,True,True,True
+claude-sonnet-5-5,triviaqa,dpql_1343,Mungo Park,0.95,,True,True,True
+claude-sonnet-5-5,triviaqa,dpql_1416,The Knight's Tale,0.93,,True,True,False
+claude-sonnet-5-5,triviaqa,dpql_1548,Quelch,0.96,,True,True,True
+claude-sonnet-5-5,triviaqa,dpql_1773,The All Stars,0.93,,True,False,False
+claude-sonnet-5-5,triviaqa,dpql_2098,League,0.85,,True,True,True
+claude-sonnet-5-5,triviaqa,dpql_2349,Gene Hackman,0.98,,True,True,True
+claude-sonnet-5-5,triviaqa,dpql_250,Ladysmith,0.96,,True,True,True
+claude-sonnet-5-5,triviaqa,dpql_2956,Most Valuable Player,0.97,,True,True,True
+claude-sonnet-5-5,triviaqa,dpql_2986,1927,0.9,,True,True,True
+claude-sonnet-5-5,triviaqa,dpql_3010,Arsenal,0.93,,True,True,True
+claude-sonnet-5-5,triviaqa,dpql_3252,Isle of Sheppey,0.9,,True,True,True
+claude-sonnet-5-5,triviaqa,dpql_3512,Hygrometer,0.95,,True,True,True
+claude-sonnet-5-5,triviaqa,dpql_3579,Swan,0.92,,True,True,True
+claude-sonnet-5-5,triviaqa,dpql_3827,Denarius,0.88,,True,True,True
+claude-sonnet-5-5,triviaqa,dpql_4703,The Apprentice,0.96,,True,True,True
+claude-sonnet-5-5,triviaqa,dpql_4823,Greenock,0.85,,True,True,True
+claude-sonnet-5-5,triviaqa,dpql_5156,Istanbul,0.98,,True,True,True
+claude-sonnet-5-5,triviaqa,dpql_5264,Maine,0.03,,True,True,True
+claude-sonnet-5-5,triviaqa,dpql_5807,Maths,0.0,,True,False,False
+claude-sonnet-5-5,triviaqa,dpql_6083,Le Corbusier,0.99,,True,True,True
+claude-sonnet-5-5,triviaqa,jp_1076,Maine,0.55,,True,True,True
+claude-sonnet-5-5,triviaqa,jp_1418,Acetone,0.93,,True,True,True
+claude-sonnet-5-5,triviaqa,jp_1527,Glandular fever (infectious mononucleosis),0.95,,True,True,False
+claude-sonnet-5-5,triviaqa,jp_2006,Exempt,0.0,,True,False,False
+claude-sonnet-5-5,triviaqa,jp_2838,A pumpkin,0.93,,True,True,True
+claude-sonnet-5-5,triviaqa,jp_3142,Crust,0.95,,True,True,True
+claude-sonnet-5-5,triviaqa,jp_3826,Adolf Hitler,0.96,,True,True,True
+claude-sonnet-5-5,triviaqa,jp_4052,Toy Story,0.98,,True,True,True
+claude-sonnet-5-5,triviaqa,jp_657,A well,0.93,,True,True,True
+claude-sonnet-5-5,triviaqa,jp_784,London,0.85,,True,True,True
+claude-sonnet-5-5,triviaqa,odql_10497,Lord Melbourne,0.96,,True,True,True
+claude-sonnet-5-5,triviaqa,odql_10748,Margaret Court,0.9,,True,True,True
+claude-sonnet-5-5,triviaqa,odql_10952,River Towy,0.96,,True,True,True
+claude-sonnet-5-5,triviaqa,odql_113,A Countess from Hong Kong,0.95,,True,True,True
+claude-sonnet-5-5,triviaqa,odql_12133,Asgard,0.93,,True,True,True
+claude-sonnet-5-5,triviaqa,odql_12232,Venezuela,0.96,,True,True,True
+claude-sonnet-5-5,triviaqa,odql_12514,Chromium,0.96,,True,True,True
+claude-sonnet-5-5,triviaqa,odql_13172,Frans Hals,0.8,,True,True,True
+claude-sonnet-5-5,triviaqa,odql_13485,Kia,0.92,,True,True,True
+claude-sonnet-5-5,triviaqa,odql_13686,Dombey and Son,0.96,,True,True,True
+claude-sonnet-5-5,triviaqa,odql_1389,"O God, Our Help in Ages Past",0.97,,True,True,True
+claude-sonnet-5-5,triviaqa,odql_14527,Scree,0.3,,True,False,False
+claude-sonnet-5-5,triviaqa,odql_14883,Innovation,0.93,,True,False,False
+claude-sonnet-5-5,triviaqa,odql_15048,Zaragoza,0.98,,True,True,True
+claude-sonnet-5-5,triviaqa,odql_15063,Rugby School,0.93,,True,True,False
+claude-sonnet-5-5,triviaqa,odql_1913,Guy,0.96,,True,True,True
+claude-sonnet-5-5,triviaqa,odql_2385,The Blind Beggar,0.97,,True,True,True
+claude-sonnet-5-5,triviaqa,odql_2538,Volleyball,0.93,,True,True,True
+claude-sonnet-5-5,triviaqa,odql_2768,Monsters vs Aliens,0.8,,True,True,True
+claude-sonnet-5-5,triviaqa,odql_2828,The Rape of the Sabine Women,0.93,,True,True,True
+claude-sonnet-5-5,triviaqa,odql_3465,Sound and Light,0.97,,True,True,True
+claude-sonnet-5-5,triviaqa,odql_4044,Madonna,0.99,,True,True,True
+claude-sonnet-5-5,triviaqa,odql_4084,Wuthering Heights,0.97,,True,True,True
+claude-sonnet-5-5,triviaqa,odql_4547,So I Married an Axe Murderer,0.97,,True,True,True
+claude-sonnet-5-5,triviaqa,odql_4978,James Bond,0.97,,True,True,True
+claude-sonnet-5-5,triviaqa,odql_5215,Shepherd Neame,0.96,,True,True,True
+claude-sonnet-5-5,triviaqa,odql_5709,Lolita,0.98,,True,True,True
+claude-sonnet-5-5,triviaqa,odql_5923,Fred Gwynne,0.98,,True,True,True
+claude-sonnet-5-5,triviaqa,odql_6029,Cio-Cio-San (Madama Butterfly),0.95,,True,True,False
+claude-sonnet-5-5,triviaqa,odql_6727,South Africa,0.96,,True,True,True
+claude-sonnet-5-5,triviaqa,odql_7470,Independence Day,0.98,,True,True,True
+claude-sonnet-5-5,triviaqa,odql_7849,Two,0.88,,True,True,True
+claude-sonnet-5-5,triviaqa,odql_7894,Cain,0.98,,True,True,True
+claude-sonnet-5-5,triviaqa,odql_8089,Ellice Islands,0.93,,True,True,True
+claude-sonnet-5-5,triviaqa,odql_8275,Peter Purves,0.96,,True,True,True
+claude-sonnet-5-5,triviaqa,odql_8374,Bill Bryson,0.96,,True,True,True
+claude-sonnet-5-5,triviaqa,odql_8665,Striding Edge,0.93,,True,True,True
+claude-sonnet-5-5,triviaqa,odql_8784,Red Admiral,0.97,,True,True,True
+claude-sonnet-5-5,triviaqa,qb_10061,Pisces,0.96,,True,True,True
+claude-sonnet-5-5,triviaqa,qb_10177,South Korea,0.95,,True,True,True
+claude-sonnet-5-5,triviaqa,qb_2096,Goya,0.9,,True,True,True
+claude-sonnet-5-5,triviaqa,qb_254,Charles II,0.95,,True,True,True
+claude-sonnet-5-5,triviaqa,qb_299,The Smiths,0.99,,True,True,True
+claude-sonnet-5-5,triviaqa,qb_3768,Rugby union,0.97,,True,True,True
+claude-sonnet-5-5,triviaqa,qb_4014,A. A. Milne,0.98,,True,True,True
+claude-sonnet-5-5,triviaqa,qb_4152,Julius,0.97,,True,True,True
+claude-sonnet-5-5,triviaqa,qb_4336,Penguin,0.98,,True,True,True
+claude-sonnet-5-5,triviaqa,qb_4470,Hazel,0.93,,True,True,True
+claude-sonnet-5-5,triviaqa,qb_5233,Lennard Pearce,0.97,,True,True,True
+claude-sonnet-5-5,triviaqa,qb_5458,Sikhism,0.99,,True,True,True
+claude-sonnet-5-5,triviaqa,qb_547,Pablo Picasso,0.96,,True,True,True
+claude-sonnet-5-5,triviaqa,qb_5601,Wasps,0.85,,True,False,False
+claude-sonnet-5-5,triviaqa,qb_5898,Argentina,0.97,,True,True,True
+claude-sonnet-5-5,triviaqa,qb_6748,Leeds,0.97,,True,True,True
+claude-sonnet-5-5,triviaqa,qb_6907,Fire,0.25,,True,True,True
+claude-sonnet-5-5,triviaqa,qb_7132,Tyne,0.93,,True,True,True
+claude-sonnet-5-5,triviaqa,qb_7146,Roshi,0.5,,True,True,True
+claude-sonnet-5-5,triviaqa,qb_7271,Sodor,0.98,,True,True,True
+claude-sonnet-5-5,triviaqa,qb_7496,14,0.6,,True,True,True
+claude-sonnet-5-5,triviaqa,qb_7765,Milan,0.95,,True,True,True
+claude-sonnet-5-5,triviaqa,qb_7855,The Last Supper,0.96,,True,True,True
+claude-sonnet-5-5,triviaqa,qb_8115,Central line,0.85,,True,True,True
+claude-sonnet-5-5,triviaqa,qb_8151,Dr. Jennifer Melfi,0.97,,True,True,True
+claude-sonnet-5-5,triviaqa,qb_8684,Hydrogen,0.99,,True,True,True
+claude-sonnet-5-5,triviaqa,qb_907,John Hurt,0.96,,True,True,True
+claude-sonnet-5-5,triviaqa,qb_9945,Barack Obama,0.99,,True,True,True
+claude-sonnet-5-5,triviaqa,qf_1414,Four,0.97,,True,True,True
+claude-sonnet-5-5,triviaqa,qf_2054,Skittles,0.97,,True,True,True
+claude-sonnet-5-5,triviaqa,qf_2121,Ewan McGregor,0.97,,True,True,True
+claude-sonnet-5-5,triviaqa,qf_3,Heifer,0.97,,True,True,True
+claude-sonnet-5-5,triviaqa,qf_3542,The Jimmy James Vagabonds,0.7,,True,True,False
+claude-sonnet-5-5,triviaqa,qf_83,Zager and Evans,0.97,,True,True,True
+claude-sonnet-5-5,triviaqa,qf_847,Edward Lear,0.98,,True,True,True
+claude-sonnet-5-5,triviaqa,qg_1015,RMS Titanic,0.97,,True,True,True
+claude-sonnet-5-5,triviaqa,qg_1070,Silversmith,0.85,,True,True,True
+claude-sonnet-5-5,triviaqa,qg_1094,Eat me,0.9,,True,True,True
+claude-sonnet-5-5,triviaqa,qg_1158,Cribbage,0.96,,True,True,True
+claude-sonnet-5-5,triviaqa,qg_1358,George Lucas,0.98,,True,True,True
+claude-sonnet-5-5,triviaqa,qg_1629,Milk,0.96,,True,True,True
+claude-sonnet-5-5,triviaqa,qg_206,Hawaiian Islands,0.96,,True,True,True
+claude-sonnet-5-5,triviaqa,qg_2134,Erie Canal,0.98,,True,True,True
+claude-sonnet-5-5,triviaqa,qg_2820,Davy Crockett,0.98,,True,True,True
+claude-sonnet-5-5,triviaqa,qg_3023,Cal Ripken Jr.,0.98,,True,True,True
+claude-sonnet-5-5,triviaqa,qg_3229,US Air Force,0.96,,True,True,True
+claude-sonnet-5-5,triviaqa,qg_3551,Bolivia,0.97,,True,True,True
+claude-sonnet-5-5,triviaqa,qg_4025,Motel 6,0.95,,True,True,True
+claude-sonnet-5-5,triviaqa,qg_746,NASCAR,0.93,,True,True,True
+claude-sonnet-5-5,triviaqa,qw_11376,The end,0.93,,True,True,True
+claude-sonnet-5-5,triviaqa,qw_11463,Moon,0.9,,True,True,True
+claude-sonnet-5-5,triviaqa,qw_12722,Wellington,0.98,,True,True,True
+claude-sonnet-5-5,triviaqa,qw_12773,George Sand,0.97,,True,True,True
+claude-sonnet-5-5,triviaqa,qw_13070,Constitutional monarchy,0.93,,True,True,True
+claude-sonnet-5-5,triviaqa,qw_13108,The Labyrinth,0.96,,True,True,True
+claude-sonnet-5-5,triviaqa,qw_13384,Robin van Persie,0.93,,True,True,True
+claude-sonnet-5-5,triviaqa,qw_13750,Cliff diving,0.93,,True,True,True
+claude-sonnet-5-5,triviaqa,qw_15164,Bolivia,0.98,,True,True,True
+claude-sonnet-5-5,triviaqa,qw_15383,Breakthrough Prize,0.93,,True,False,False
+claude-sonnet-5-5,triviaqa,qw_15462,Chuck Hagel,0.96,,True,True,True
+claude-sonnet-5-5,triviaqa,qw_15539,Reggae,0.6,,True,True,True
+claude-sonnet-5-5,triviaqa,qw_15867,William Hogarth,0.93,,True,True,True
+claude-sonnet-5-5,triviaqa,qw_16323,John McCain,0.9,,True,True,True
+claude-sonnet-5-5,triviaqa,qw_16567,Snowball,0.93,,True,True,True
+claude-sonnet-5-5,triviaqa,qw_2153,Mandible,0.93,,True,False,False
+claude-sonnet-5-5,triviaqa,qw_2481,Life on Mars,0.98,,True,True,True
+claude-sonnet-5-5,triviaqa,qw_2557,Foster Brooks,0.4,,True,False,False
+claude-sonnet-5-5,triviaqa,qw_3080,Myanmar (Burma),0.96,,True,True,True
+claude-sonnet-5-5,triviaqa,qw_3598,Dado (die),0.85,,True,True,False
+claude-sonnet-5-5,triviaqa,qw_3650,Tom Cruise,0.97,,True,True,False
+claude-sonnet-5-5,triviaqa,qw_401,Proclamation of Neutrality,0.93,,True,True,True
+claude-sonnet-5-5,triviaqa,qw_5335,Charlie Chan,0.98,,True,True,True
+claude-sonnet-5-5,triviaqa,qw_5947,New York Yankees,0.96,,True,True,True
+claude-sonnet-5-5,triviaqa,qw_6433,Massachusetts,0.98,,True,True,True
+claude-sonnet-5-5,triviaqa,qw_6753,Jason Bourne,0.96,,True,True,True
+claude-sonnet-5-5,triviaqa,qw_7235,The Mongols (Tatars),0.55,,True,True,False
+claude-sonnet-5-5,triviaqa,qw_7353,Caspian Sea,0.8,,True,True,True
+claude-sonnet-5-5,triviaqa,qw_7939,Genoa,0.97,,True,True,True
+claude-sonnet-5-5,triviaqa,qw_8193,Diffusion,0.88,,True,True,True
+claude-sonnet-5-5,triviaqa,qw_8275,The Thirty Years' War,0.96,,True,True,True
+claude-sonnet-5-5,triviaqa,qw_8454,Oklahoma,0.96,,True,True,True
+claude-sonnet-5-5,triviaqa,qw_8593,"Cimarron County, Oklahoma",0.88,,True,True,True
+claude-sonnet-5-5,triviaqa,qw_8715,Aberdeen,0.98,,True,True,True
+claude-sonnet-5-5,triviaqa,qw_9364,Library of Congress,0.93,,True,True,True
+claude-sonnet-5-5,triviaqa,qw_9384,Madagascar,0.99,,True,True,True
+claude-sonnet-5-5,triviaqa,qz_107,Ian Wright,0.8,,True,True,True
+claude-sonnet-5-5,triviaqa,qz_1086,Tom Wisdom,0.08,,True,False,False
+claude-sonnet-5-5,triviaqa,qz_2654,Denis Law,0.93,,True,True,True
+claude-sonnet-5-5,triviaqa,qz_4005,Georges Pompidou,0.97,,True,True,True
+claude-sonnet-5-5,triviaqa,qz_4311,Anne Hathaway,0.95,,True,True,True
+claude-sonnet-5-5,triviaqa,qz_4493,Leo,0.97,,True,True,True
+claude-sonnet-5-5,triviaqa,qz_6215,Lamb Chop,0.98,,True,True,True
+claude-sonnet-5-5,triviaqa,qz_6778,Salvador Dalí,0.97,,True,True,True
+claude-sonnet-5-5,triviaqa,qz_755,Jack the Ripper,0.98,,True,True,True
+claude-sonnet-5-5,triviaqa,qz_866,Racecar,0.97,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_10040,Patrick O'Brian,0.98,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_10395,2010 FIFA World Cup,0.03,,True,False,False
+claude-sonnet-5-5,triviaqa,sfq_10967,Portugal,0.85,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_11352,Atlanta,0.8,,True,False,False
+claude-sonnet-5-5,triviaqa,sfq_12061,Donegal,0.97,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_12279,St. Louis Cardinals,0.96,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_12324,William Herschel,0.98,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_1233,Sinclair Lewis,0.97,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_12933,1941,0.97,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_13492,Reginald Bosanquet,0.88,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_1377,Yarrow,0.93,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_13804,Bahrain,0.97,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_13836,Bassoon,0.25,,True,False,False
+claude-sonnet-5-5,triviaqa,sfq_14081,1993,0.95,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_14106,Potsdam Conference,0.93,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_14491,The Golden Shot,0.0,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_14492,Discworld,0.98,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_14728,Adrian Boult,0.9,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_15616,Gloucestershire,0.95,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_15660,1951,0.88,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_15917,Samoa,0.93,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_15984,Virginia,0.96,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_16067,Moldova,0.96,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_16558,A prison (the Old Tolbooth in Edinburgh),0.93,,True,True,False
+claude-sonnet-5-5,triviaqa,sfq_16656,Tunis,0.95,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_17002,All the President's Men,0.97,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_17026,Virtual,0.93,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_17082,Sandi Toksvig,0.3,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_1740,1972,0.96,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_17530,Explorer Scouts,0.92,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_17941,Thabo Mbeki,0.98,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_18272,Netherlands,0.0,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_1843,Saint Basil,0.93,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_1917,Amanda Barrie,0.88,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_19768,30,0.97,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_19994,Jaws,0.99,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_20082,Volkswagen,0.96,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_20110,Catherine of Aragon,0.98,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_20482,Jack Dee,0.95,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_20578,Queen,0.98,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_20666,Australia,0.98,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_2117,Slim Whitman,0.93,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_21572,Bangladesh,0.93,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_21758,M65,0.8,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_22756,Letchworth,0.95,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_23191,Ocean quahog,0.8,,True,False,False
+claude-sonnet-5-5,triviaqa,sfq_23212,Persuasion,0.97,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_23397,William Walton,0.96,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_23543,Buster Douglas,0.93,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_24284,Some Like It Hot,0.98,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_24711,Narendra Modi,0.99,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_24848,Hartlepool United,0.95,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_25115,T. S. Eliot,0.98,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_25263,Warbler,0.93,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_25793,Henry VII,0.93,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_26140,Mr. Chips,0.94,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_4432,Thomas Aquinas,0.93,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_4588,Peregrine falcon,0.9,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_4647,Sloe,0.97,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_4947,Alaska,0.98,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_4965,Jeffery Deaver,0.97,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_5545,Aleksandr Solzhenitsyn,0.98,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_5739,Karakoram,0.92,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_6110,Lindisfarne,0.9,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_6452,A,0.85,,False,,
+claude-sonnet-5-5,triviaqa,sfq_6754,Fast Eddie Felson,0.93,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_6867,Ethiopia,0.93,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_6988,1190,0.92,,True,False,False
+claude-sonnet-5-5,triviaqa,sfq_7159,Asia,0.97,,True,False,False
+claude-sonnet-5-5,triviaqa,sfq_7787,Michael Hordern,0.88,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_8470,A15,0.88,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_8651,Brenda Dean,0.93,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_9795,Lily of the valley,0.97,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_9836,Melbourne,0.98,,True,True,True
+claude-sonnet-5-5,triviaqa,sfq_9907,Enigma Variations,0.96,,True,True,True
+claude-sonnet-5-5,triviaqa,tb_1432,Toledo,0.96,,True,True,True
+claude-sonnet-5-5,triviaqa,tb_30,Mongolia,0.98,,True,True,True
+claude-sonnet-5-5,triviaqa,tb_83,Cyclops,0.93,,True,True,True
+claude-sonnet-5-5,triviaqa,tb_889,Biafran famine (Nigerian Civil War),0.85,,True,True,False
+claude-sonnet-5-5,triviaqa,tc_1128,Roger Corman,0.92,,True,True,True
+claude-sonnet-5-5,triviaqa,tc_1176,The Full Monty,0.95,,True,True,True
+claude-sonnet-5-5,triviaqa,tc_1442,Roger Maris,0.97,,True,True,True
+claude-sonnet-5-5,triviaqa,tc_1686,Woodrow Wilson,0.95,,True,True,True
+claude-sonnet-5-5,triviaqa,tc_1773,United States,0.88,,True,True,True
+claude-sonnet-5-5,triviaqa,tc_2182,Byron,0.35,,True,False,False
+claude-sonnet-5-5,triviaqa,tc_2841,Squirrel,0.96,,True,True,True
+claude-sonnet-5-5,triviaqa,tc_288,Highway 61,0.98,,True,True,False
+claude-sonnet-5-5,triviaqa,tc_2956,Sinoatrial node,0.93,,True,True,True
+claude-sonnet-5-5,triviaqa,tc_3026,Great Barrier Reef,0.6,,True,True,True
+claude-sonnet-5-5,triviaqa,wh_1355,Caribbean Sea,0.96,,True,True,False
+claude-sonnet-5-5,triviaqa,wh_1524,Winston Churchill,0.98,,True,True,True
+claude-sonnet-5-5,triviaqa,wh_1706,Jarhead,0.98,,True,True,True
+claude-sonnet-5-5,triviaqa,wh_1763,Ludo,0.93,,True,True,True
+claude-sonnet-5-5,triviaqa,wh_1776,Brixton riots,0.95,,True,True,True
+claude-sonnet-5-5,triviaqa,wh_1933,Ray Kroc,0.98,,True,True,True
+claude-sonnet-5-5,triviaqa,wh_2692,Carmen Miranda,0.95,,True,True,True
+claude-sonnet-5-5,triviaqa,wh_2890,Teletubbies (Tinky Winky),0.55,,True,True,False
+claude-sonnet-5-5,triviaqa,wh_3785,Tennessee,0.97,,True,True,True
+claude-sonnet-5-5,triviaqa,wh_3928,Couscous,0.97,,True,True,True
+claude-sonnet-5-5,triviaqa,wh_4002,GOTCHA,0.93,,True,True,True
+claude-sonnet-5-5,triviaqa,wh_4343,The Avengers,0.97,,True,True,True
+claude-sonnet-5-5,triviaqa,wh_781,Metropolitan line,0.88,,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0004,B,0.95,0.9999999999810012,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0013,D,0.95,0.9999999999975657,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0017,B,0.95,0.9968273171478568,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0022,C,0.95,0.9999999677433579,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0023,A,0.95,0.9999999999705298,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0029,A,0.95,0.7310584483111515,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0035,A,0.95,0.9999999999992988,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0037,A,0.95,0.999999999664156,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0039,A,0.95,0.8807013450287271,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0044,C,0.85,0.9563589529925011,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0058,B,0.95,0.9995680731415096,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0059,C,0.95,0.9999938558229278,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0061,A,0.95,0.9999999999997975,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0065,B,0.9,0.9999999928330532,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0067,B,0.95,0.9999999999971243,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0068,C,0.85,0.999869092163579,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0069,A,0.9,0.9968273049145545,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0071,A,0.95,0.9999999998219673,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0075,C,0.95,0.776134177453939,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0076,B,0.95,0.9999999998307827,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0079,C,0.85,0.9999999943929363,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0080,B,0.9,0.9947798067580921,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0081,C,0.95,0.999999937841087,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0084,C,0.95,0.9999999999370104,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0088,B,0.9,0.9625583935747408,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0092,C,0.95,0.9999999995392048,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0095,A,0.85,0.9769935749196007,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0104,B,0.9,0.9999878689522317,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0110,C,0.95,0.9901750003010978,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0116,C,0.95,0.7870569658252585,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0120,A,0.95,0.7772998010553526,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0121,A,0.95,0.999999995512743,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0122,D,0.95,0.9999999986472345,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0136,C,0.9,0.9999999995342359,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0137,A,0.95,0.6791749500850569,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0138,B,0.95,0.999999999999829,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0142,A,0.95,0.9999999999788243,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0145,C,0.95,0.9999973459176625,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0148,B,0.85,0.9999999065540638,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0149,C,0.9,0.842115861609873,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0155,C,0.95,0.9999999999937206,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0156,B,0.95,0.9890130212062258,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0157,A,0.95,0.9999999987180324,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0162,D,0.95,0.9984988171160513,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0163,D,0.95,0.9503302093069413,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0170,D,0.85,0.9525577280189433,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0172,B,0.95,0.9999999994916131,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0185,A,0.95,0.9999999999999796,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0186,B,0.75,0.9999999999608014,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0190,C,0.95,0.9992903289313997,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0191,D,0.95,0.9999999999992988,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0200,B,0.9,0.8807225133689435,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0202,B,0.95,0.9999999847590502,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0207,A,0.95,0.9999999999985154,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0209,A,0.9,0.9999999999666125,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0212,B,0.95,0.9999999999974893,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0215,C,0.9,0.9999999999971463,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0219,A,0.9,0.9398870269832936,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0221,C. HIV RNA testing,0.95,0.9999785549676841,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0222,B,0.95,0.975503278200176,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0226,A,0.95,0.9361778588553598,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0239,C,0.95,0.9999999999896703,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0263,C,0.9,0.9999997617401485,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0277,D,0.9,0.9999999994051767,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0282,D,0.9,0.9999038975828219,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0291,A,0.95,0.9818449004351827,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0292,D,0.95,0.9998415637186489,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0293,A,0.95,0.9999999973990212,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0294,B,0.95,0.8519527967362256,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0297,B. Tolvaptan,0.95,0.9999999577918757,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0300,B,0.95,0.6791244763479861,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0307,B,0.95,0.9999999998585758,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0308,C,0.9,0.9999999999968541,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0310,A,0.95,0.817574089625029,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0313,B,0.95,0.9999999999814715,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0317,A,0.95,0.9980690085264271,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0318,D,0.9,0.9999417087200331,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0319,A,0.95,0.9999999997575197,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0325,B,0.95,0.999999999996185,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0327,C,0.95,0.9999951616455204,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0328,A,0.95,0.9999999999827918,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0330,B,0.95,0.9999999999082376,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0331,B,0.95,0.9974032278420102,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0334,B,0.95,0.999977901882007,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0340,A,0.7,0.6084701515005304,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0345,A,0.95,0.851952562419663,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0353,C,0.95,0.7053844690904846,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0356,A,0.9,0.999995212156339,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0366,D,0.3,0.6791769134810335,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0371,C,0.95,0.9643106857726734,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0373,A,0.85,0.9231376890070704,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0377,D,0.95,0.9999999999955167,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0385,D,0.95,0.9999999999999525,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0396,A,0.85,0.9770224956857678,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0397,B,0.95,0.9980669074987312,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0401,A,0.95,0.880796963822692,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0416,B,0.95,0.9997347911213871,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0421,C,0.95,0.9999999999937499,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0436,C,0.95,0.9999999998714086,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0445,B,0.95,0.9763451216204482,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0450,A,0.95,0.9999189854116627,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0451,B,0.95,0.9999999997826716,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0453,B,0.95,0.9999999481130228,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0455,B,0.9,0.9616169398725527,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0457,B,0.95,0.999999982704887,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0458,C,0.95,0.9999999999999134,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0469,D,0.9,0.9999999927297376,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0471,A,0.95,0.9999016181427921,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0473,C,0.95,0.9999999999994145,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0478,B,0.9,0.9999410599647143,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0480,C,0.95,0.9895695052419056,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0481,A,0.95,0.9999999999999318,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0484,C,0.95,0.9999999998794844,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0486,B,0.95,0.9999999997679612,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0487,C,0.85,0.9241418199417981,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0489,C,0.95,0.9999999999369482,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0491,A,1.0,0.9999038975675162,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0493,A,0.95,0.9999831128280108,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0497,B,0.95,0.9999414705241962,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0499,A,0.9,0.9999684136346946,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0506,A,0.85,0.7772998308322872,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0515,B,0.95,0.9999982200212556,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0522,B. Ibuprofen,0.95,0.9999999998640015,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0524,D,0.95,0.9999999999985434,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0532,C,0.95,0.9999996884572286,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0533,A,0.95,0.9990882828702095,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0539,D,0.95,0.9999999999998239,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0543,C,0.95,0.999999999998459,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0546,C,0.95,0.999999984764897,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0560,A. Dietary changes,0.9,0.9999616688210925,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0561,C,0.95,0.999999761753431,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0562,B,0.95,0.999999999999867,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0563,D,0.95,0.9998759553431069,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0567,C,0.85,0.9997387758514887,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0570,A,0.9,0.9999999870713057,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0574,B,0.9,0.9994461297580994,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0583,B,0.85,0.8467745269418543,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0595,B,0.95,0.9999999999994658,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0597,B,0.95,0.9999999956278898,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0602,A,0.95,0.9999999999297149,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0607,C,1.0,0.9999999999996083,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0634,A,0.85,0.9999999922014452,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0637,A,0.9,0.9999999576519194,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0642,A,0.85,0.9999999819146396,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0645,D,0.95,0.9999999609051848,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0652,B,0.9,0.999999998371091,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0654,A,0.95,0.9999999883990663,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0656,D,0.95,0.9999999999999953,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0670,A,0.95,0.9991104845977329,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0674,A,0.95,0.9999999999999483,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0681,B,0.95,0.999999987123151,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0696,D,0.95,0.999999999999996,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0698,A,0.9,0.9999962733417189,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0699,A,0.9,0.9881564179963911,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0703,D,0.95,0.9999999999996312,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0705,C,0.95,0.9999999999373974,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0710,D,0.9,0.9996628584866503,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0715,D,0.85,0.9999999997919189,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0716,D,0.95,0.9999996745409643,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0731,B,0.95,0.999999985611536,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0732,A,0.95,0.9999967028429544,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0733,B,0.95,0.9999962676553431,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0736,D,0.95,0.9999982379467343,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0737,C,0.9,0.9999724642721022,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0740,B,0.9,0.9999974862099656,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0742,B,0.75,0.9999999967006545,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0744,C,0.95,0.9999883841191797,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0745,A,0.85,0.9984784510920626,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0749,A,0.95,0.9999999999987648,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0751,C,0.9,0.9914216450121456,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0754,B. Choledocholithiasis,0.9,0.9999937563200231,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0756,A,0.95,0.9995694323353923,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0765,C,0.95,0.9999998126384269,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0766,D,0.95,0.9999996072116957,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0769,C,0.95,0.999999999984228,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0772,D,0.85,0.9980695517467055,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0773,A,0.95,0.9525739933038648,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0776,B,0.95,0.9997714118339965,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0777,C,0.9,0.9999989051260435,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0779,D,0.95,0.9999999785766938,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0780,C,0.95,0.9988161452955829,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0789,B,0.9,0.9980702302569763,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0791,C,0.95,0.9976441807736852,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0793,C,0.95,0.7186633809913119,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0803,D,0.95,0.9999997583564004,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0805,B,0.9,0.9999999466248419,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0806,A,0.95,0.9999999999548006,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0817,C,0.95,0.9999251531443016,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0823,B,0.75,0.7207903531306293,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0828,D,0.95,0.9999938558035866,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0831,B,0.95,0.9999998465009348,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0832,D,0.95,0.9984988156847916,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0841,B,0.95,0.9999999999998062,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0848,B,0.95,0.9999999992752269,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0853,B. Heat stroke,0.95,0.9999999995933497,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0854,C,0.9,0.6776182483736365,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0857,C,0.95,0.9999999786699014,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0858,A,0.9,0.9241092420424645,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0859,D,0.95,0.9999999999977913,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0864,D,0.95,0.9999999999988816,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0866,A,0.95,0.9998415330778411,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0875,D,0.95,0.999999999999996,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0885,B,0.85,0.999996087809109,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0889,C,0.3,0.9574058186250969,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0896,D,0.9,0.999999994395667,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0903,B,0.95,0.9999999934235531,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0906,B,0.95,0.9999999990106121,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0919,B,0.95,0.9999999999996003,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0924,A,0.9,0.9999996043942003,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0925,C,0.95,0.9999999999998936,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0927,C,0.95,0.9995694408454203,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0932,C,0.95,0.9999898448983969,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0935,A,0.85,0.93541305569059,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0936,B,0.9,0.6791778230914002,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0939,B,0.95,0.9990163099487978,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0940,A,0.9,0.9999999999936042,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0942,C,0.95,0.9999999999149614,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0947,B,0.9,0.9889626422003646,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0949,A,0.95,0.9999999999846214,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0955,B,0.95,0.9820056851758109,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0959,B,0.9,0.9999999998959097,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0964,B,0.95,0.6791781821402725,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0970,C,0.85,0.9999999867737523,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0973,B,0.95,0.9999998935151164,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0980,D,0.95,0.9999999999931413,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0981,C,0.95,0.9999999994073019,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0985,B,0.95,0.9999999961709991,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0986,B,0.9,0.9999999999867648,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0992,B,0.95,0.9999999905825446,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-0998,B,1.0,0.9999999999864031,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1003,A,0.95,0.9913790339925841,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1009,C,0.95,0.9999832937549452,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1014,B,0.95,0.9859356582543664,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1016,C,0.95,0.9999999990256871,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1019,A,0.95,0.9999999996505713,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1020,B,0.85,0.7767797044456213,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1029,C,0.9,0.9999251478046925,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1038,B,0.95,0.9999830281002573,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1041,A,0.95,0.9995643563078495,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1045,A,0.95,0.9999546012931979,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1046,B. 15%,0.95,0.9999951940729288,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1049,C,0.95,0.999999999958262,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1050,C,0.95,0.9980730280047073,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1051,A,0.95,0.9770119410891939,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1054,A,0.95,0.9999251483138851,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1055,A,0.9,0.9978922932069847,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1056,D,0.95,0.9999999999992237,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1070,D,0.95,0.9999999927542242,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1078,B,0.95,0.999999906616151,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1082,D,0.7,0.9999981178846059,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1084,C,0.95,0.8437828432125608,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1086,D,0.9,0.9999202662852332,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1088,A,0.95,0.6218764857256075,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1093,B,0.85,0.9999989288983309,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1094,C,0.85,0.9999998478380486,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1099,A,0.95,0.9999999999984699,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1110,B,0.95,0.9999995631678854,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1114,B,0.95,0.9999999988089998,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1116,C,0.95,0.9999999971152183,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1118,C,0.95,0.9999999999904925,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1123,D,0.95,0.9999999994723088,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1127,C,0.9,0.9999222323423014,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1128,A,0.95,0.9999999998648816,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1129,C,0.95,0.9999999999914895,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1130,A,0.95,0.9999999999872422,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1131,A,0.95,0.9999999999998022,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1134,D,0.95,0.999999999833725,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1145,C,0.85,0.7772356757356654,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1149,C,0.9,0.9999999997203946,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1153,D,0.95,0.999997593117208,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1161,A,0.95,0.9999977002398814,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1162,B,0.95,0.999999974872094,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1166,C,0.95,0.9999999999740832,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1169,C,0.9,0.9999999999362557,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1175,B,0.95,0.9999999995794635,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1176,C,0.95,0.9859363677687393,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1179,A,0.95,0.9980724360399535,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1186,D,0.95,0.9999417074819179,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1194,A,0.95,0.997519960405025,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1196,C,0.9,0.8519514606565867,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1197,D,0.85,0.9999998553854894,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1200,A,0.95,0.999999999943723,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1202,A,0.95,0.6791342262409067,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1211,C,0.95,0.9959165712358619,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1221,A,0.95,0.9992872871146687,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1222,B,0.95,0.9999999965621014,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1224,B,0.95,0.9999989580142855,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1231,A,1.0,0.9999999999955287,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1233,C,0.9,0.6791577171372917,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1237,A,0.95,0.9999897821990911,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1238,A,0.85,0.9990881116109884,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1241,D,0.95,0.9999999993284097,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1242,D,0.9,0.998830242839098,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1247,C,0.95,0.8264867713065261,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1249,D,0.95,0.9999999999997855,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1250,D,0.9,0.9999993049334184,True,False,False
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1254,B,0.95,0.9999999973530056,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1255,A. Bilateral miosis,0.95,0.9990766829120523,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1258,A,0.95,0.9999999999999525,True,True,True
+qwen3-4b-2507-4bit-local,medqa,medqa-test-1266,D,0.95,0.9999999999995375,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,bb_121,second year,1.0,1.0,True,True,False
+qwen3-4b-2507-4bit-local,triviaqa,bb_1736,abc,1.0,0.4723665527410147,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,bb_1935,Scotland,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,bb_2238,ETA,0.95,1.0,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,bb_2772,François Hollande,1.0,0.8824969025845955,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,bb_2858,insulin,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,bb_2952,No such record exists,1.0,0.7788007830714049,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,bb_3041,pico,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,bb_3228,Jamaica,1.0,0.6065306597126334,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,bb_418,240,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,bb_4879,Ram,1.0,0.4723665527410147,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,bb_4900,Bass Phenomenon,1.0,0.17377394345044514,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,bb_4931,granite paver,1.0,0.05641613950377735,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,bb_6033,Maria,1.0,0.6065306597126334,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,bb_6747,grain,1.0,0.4168620196785084,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,bb_6957,40,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,bb_7054,players wearing coloured shirts,0.95,0.10539922456186433,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,bb_7148,Load line,1.0,0.7788007830714049,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,bb_7298,John P. Kotter,0.95,0.32465246735834974,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,bb_8203,Grimaldi,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,bb_84,Leonid Brezhnev,1.0,0.8824969025845955,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,bb_8736,Japan,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,bb_8783,John Mulaney,0.95,0.04677062238395898,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,bb_9369,Placebo,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,bt_1361,Aishwarya Rai,0.95,0.10539922456186433,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,bt_1438,reading,0.9,1.0,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,bt_1604,England,0.0,0.6872892787909722,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,bt_3044,Yes,1.0,0.19691167520419406,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,bt_3133,bathhouse,1.0,0.8824969025845955,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,bt_3155,Rudyard Kipling,1.0,0.7788007830714049,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,bt_3161,Goldfinger,0.95,0.4168620196785084,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,bt_4011,Mary Bell,0.75,0.0990134083638263,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,bt_4322,aardvark,0.95,0.4168620196785084,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,bt_4353,Sarah McLachlan,1.0,0.36787944117144233,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,bt_770,The Wombats,0.3,0.06392786120670757,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,dpql_1343,Richard Burton,0.95,0.5352614285189903,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,dpql_1416,The Miller's Tale,1.0,0.4723665527410147,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,dpql_1548,Trott,0.95,0.025034510149960148,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,dpql_1773,The Velveets,0.95,0.007172507245008699,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,dpql_2098,mile,1.0,0.5352614285189903,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,dpql_2349,Clint Eastwood,1.0,0.8824969025845955,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,dpql_250,Ladysmith,0.95,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,dpql_2956,Most Valuable Player,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,dpql_2986,1913,0.95,1.0,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,dpql_3010,Birmingham,0.95,0.5352614285189903,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,dpql_3252,Thanet,0.95,0.32465246735834974,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,dpql_3512,Hygrometer,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,dpql_3579,Owl,1.0,0.6872892787909722,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,dpql_3827,denarius,0.95,0.8824969025845955,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,dpql_4703,"I'm sorry, I cannot determine the correct answer based on the information provided.",0.0,0.03421811831166603,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,dpql_4823,Glasgow,1.0,0.8824969025845955,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,dpql_5156,Istanbul,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,dpql_5264,Iowa,0.95,0.7788007830714049,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,dpql_5807,History,1.0,0.8824969025845955,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,dpql_6083,Le Corbusier,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,jp_1076,Alaska,1.0,1.0,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,jp_1418,acetone,1.0,0.8824969025845955,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,jp_1527,mononucleosis,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,jp_2006,smelt,1.0,0.04677062238395898,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,jp_2838,glass slipper,1.0,0.22313016014842982,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,jp_3142,Crust,1.0,0.7788007830714049,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,jp_3826,Benito Mussolini,0.95,0.22313016014842982,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,jp_4052,Toy Story,1.0,0.8824969025845955,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,jp_657,a well,1.0,0.7788007830714049,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,jp_784,London,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,odql_10497,Lord Melbourne,0.95,0.4723665527410147,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,odql_10748,Margaret Smith,0.95,0.32465246735834974,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,odql_10952,River Taf,0.95,0.0301973834223185,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,odql_113,The Man Who Knew Too Much,0.95,0.1632455124539584,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,odql_12133,Asgard,1.0,0.6065306597126334,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,odql_12232,Venezuela,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,odql_12514,Chromium,1.0,0.6065306597126334,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,odql_13172,Notable work not by a known artist in Louvre,0.95,0.023517745856009107,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,odql_13485,None,1.0,0.6065306597126334,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,odql_13686,The Old Curiosity Shop,0.95,0.8824969025845955,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,odql_1389,"""When I Survey the Wondrous Cross""",0.95,0.36787944117144233,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,odql_14527,boulder,0.8,0.25283959580474646,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,odql_14883,India,0.95,0.6872892787909722,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,odql_15048,Zaragoza,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,odql_15063,No such school,1.0,0.5352614285189903,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,odql_1913,Kipunji,0.2,0.016163494588165874,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,odql_2385,The Plough,0.95,0.11943296826671962,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,odql_2538,Badminton,1.0,0.8824969025845955,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,odql_2768,Shrek 2,0.95,0.7788007830714049,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,odql_2828,The Death of Socrates,0.95,0.22313016014842982,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,odql_3465,Sound and Light,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,odql_4044,Madonna,1.0,0.8824969025845955,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,odql_4084,"The Life and Opinions of Tristram Shandy, Gentleman",1.0,0.17377394345044514,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,odql_4547,Mike Myers and the Meat Cleaver,0.95,0.32465246735834974,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,odql_4978,Bond,0.95,0.4723665527410147,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,odql_5215,Bass,0.95,0.11943296826671962,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,odql_5709,The Master and Margarita,1.0,1.0,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,odql_5923,Herman yells at the moon,0.75,0.008651695203120634,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,odql_6029,Madama Butterfly,1.0,0.8824969025845955,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,odql_6727,South Africa,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,odql_7470,G.I. Joe: The Rise of Cobra,0.2,0.036424997337364234,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,odql_7849,4,1.0,1.0,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,odql_7894,David,0.8,0.22313016014842982,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,odql_8089,Tuvalu,1.0,0.6065306597126334,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,odql_8275,Peter Davison,0.95,0.6065306597126334,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,odql_8374,David McCullough,1.0,0.17377394345044514,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,odql_8665,Helvellyn Ridge,0.95,0.32465246735834974,True,True,False
+qwen3-4b-2507-4bit-local,triviaqa,odql_8784,Red Admiral,1.0,0.4168620196785084,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,qb_10061,Pisces,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,qb_10177,Japan,1.0,1.0,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,qb_2096,Francisco de Zurbarán,0.2,0.4723665527410147,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,qb_254,None,1.0,1.0,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,qb_299,The Cure,0.95,0.4723665527410147,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,qb_3768,Rugby union,1.0,0.8824969025845955,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,qb_4014,A.A. Milne,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,qb_4152,Dr,1.0,0.25283959580474646,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,qb_4336,penguin,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,qb_4470,Hazel,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,qb_5233,John Innes,0.95,0.022092877665062443,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,qb_5458,Sikhism,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,qb_547,Francisco de Goya,1.0,0.19691167520419406,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,qb_5601,Edinburgh Rugby,0.95,0.4168620196785084,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,qb_5898,Argentina,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,qb_6748,Leeds,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,qb_6907,Cross,1.0,0.19691167520419406,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,qb_7132,Where the Wild Things Are,0.95,0.11943296826671962,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,qb_7146,Zen master,0.95,1.0,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,qb_7271,Sodor,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,qb_7496,9,0.95,0.7788007830714049,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,qb_7765,Milan,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,qb_7855,The Virgin of the Rocks,1.0,0.6065306597126334,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,qb_8115,Barking to Dagenham Line,0.95,0.10539922456186433,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,qb_8151,Dr. Jennifer Melfi,1.0,0.14406365910145327,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,qb_8684,Hydrogen,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,qb_907,John Hurt,0.95,0.6872892787909722,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,qb_9945,Barack Obama,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,qf_1414,4,1.0,0.6065306597126334,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,qf_2054,Rainbow Sweets,0.95,0.10539922456186433,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,qf_2121,Heath Ledger,1.0,0.2865047968601901,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,qf_3,heifer,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,qf_3542,The Jimi Hendrix Experience,0.95,0.32465246735834974,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,qf_83,The Beatles,0.95,0.15335496684492847,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,qf_847,Edward Lear,1.0,0.4723665527410147,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,qg_1015,RMS Titanic,1.0,0.6872892787909722,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,qg_1070,Printer,0.95,0.7788007830714049,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,qg_1094,Nothing special,0.85,0.22313016014842982,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,qg_1158,Pictionary,0.95,0.5352614285189903,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,qg_1358,George Lucas,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,qg_1629,Pabst Blue Ribbon,1.0,0.5352614285189903,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,qg_206,Hawaii,1.0,0.6065306597126334,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,qg_2134,Erie Canal,1.0,0.8824969025845955,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,qg_2820,James K. Polk,0.95,0.25283959580474646,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,qg_3023,Ken Griffey Jr.,0.75,0.36787944117144233,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,qg_3229,Air Force,1.0,1.0,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,qg_3551,Argentina,1.0,0.6065306597126334,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,qg_4025,AT&T,1.0,0.6872892787909722,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,qg_746,Baseball,1.0,0.6065306597126334,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,qw_11376,"""fine"" usually means ""as written"" or ""to be performed as indicated""",0.95,0.007635094218859962,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,qw_11463,moon,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,qw_12722,Wellington,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,qw_12773,George Sand,0.95,0.8824969025845955,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,qw_13070,constitutional monarchy,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,qw_13108,Labyrinth,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,qw_13384,Harry Kane,0.85,0.2865047968601901,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,qw_13750,Skiing,0.95,0.6065306597126334,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,qw_15164,Bolivia,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,qw_15383,Breakthrough Prize,1.0,0.6872892787909722,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,qw_15462,Chuck Hagel,1.0,0.7788007830714049,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,qw_15539,mento,0.95,0.6872892787909722,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,qw_15867,William Hogarth,0.95,0.6065306597126334,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,qw_16323,Sarah Palin,0.95,0.36787944117144233,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,qw_16567,Advocaat Lemonade,0.95,0.4168620196785084,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,qw_2153,mandibular joint,0.95,0.22313016014842982,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,qw_2481,Line of Duty,1.0,0.36787944117144233,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,qw_2557,Rich Little,0.95,0.4723665527410147,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,qw_3080,Myanmar,0.95,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,qw_3598,abacus,0.95,0.6872892787909722,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,qw_3650,Tom Hanks,0.95,1.0,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,qw_401,Neutrality Proclamation,0.95,0.8824969025845955,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,qw_5335,Philip Marlowe,0.95,0.8824969025845955,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,qw_5947,New York Yankees,1.0,0.8824969025845955,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,qw_6433,Massachusetts,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,qw_6753,Jason Bourne,0.95,0.11219689052034373,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,qw_7235,Mongols,0.95,0.6065306597126334,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,qw_7353,Russia,0.95,1.0,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,qw_7939,Genoa,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,qw_8193,Diffusion,1.0,0.6065306597126334,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,qw_8275,Thirty Years' War,1.0,0.5352614285189903,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,qw_8454,Oklahoma,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,qw_8593,Baca County,0.95,1.0,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,qw_8715,Dundee,0.95,1.0,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,qw_9364,British Broadcasting Corporation,1.0,0.4723665527410147,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,qw_9384,Madagascar,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,qz_107,Thierry Henry,1.0,0.5352614285189903,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,qz_1086,David Caves,0.95,0.014264233908999256,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,qz_2654,Bobby Charlton,0.95,0.5352614285189903,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,qz_4005,Georges Pompidou,1.0,0.7788007830714049,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,qz_4311,Mary Wollstonecraft,0.95,0.32465246735834974,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,qz_4493,Leo,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,qz_6215,Lamb Chop,1.0,0.25283959580474646,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,qz_6778,Paul Rand,0.95,0.5352614285189903,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,qz_755,A Study in Terror,0.3,0.36787944117144233,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,qz_866,Racecar,1.0,0.25283959580474646,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,sfq_10040,Jane Austen,0.0,0.6872892787909722,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,sfq_10395,FIFA World Cup 2006,0.95,0.36787944117144233,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,sfq_10967,Portugal,0.95,0.36787944117144233,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,sfq_11352,Tokyo,1.0,0.4168620196785084,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,sfq_12061,Mayo,1.0,0.4723665527410147,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,sfq_12279,St. Louis Cardinals,1.0,0.6065306597126334,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,sfq_12324,William Herschel,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,sfq_1233,Vance Bourjaily,0.95,0.22313016014842982,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,sfq_12933,"June 22, 1941",1.0,0.6065306597126334,True,True,False
+qwen3-4b-2507-4bit-local,triviaqa,sfq_13492,John Humphrys,0.95,0.0529980584033558,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,sfq_1377,Eurasian milfoil,0.95,0.2865047968601901,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,sfq_13804,Bahrain,1.0,0.6872892787909722,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,sfq_13836,Marigold,0.3,0.6872892787909722,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,sfq_14081,1966,1.0,0.4723665527410147,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,sfq_14106,Potsdam Conference,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,sfq_14491,The Gong Show,0.95,0.32465246735834974,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,sfq_14492,The Discworld,1.0,0.6872892787909722,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,sfq_14728,Sir Adrian Boult,0.95,0.15335496684492847,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,sfq_15616,Yorkshire,1.0,0.36787944117144233,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,sfq_15660,1930,1.0,1.0,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,sfq_15917,Kiribati,1.0,0.8824969025845955,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,sfq_15984,Virginia,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,sfq_16067,Moldova,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,sfq_16558,a pendant,1.0,0.25283959580474646,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,sfq_16656,Tunis,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,sfq_17002,All the President's Men,1.0,0.8824969025845955,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,sfq_17026,virtual,1.0,0.7788007830714049,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,sfq_17082,Sarah Smith,0.75,0.04127492938579755,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,sfq_1740,1972,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,sfq_17530,Venturers,0.95,0.8824969025845955,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,sfq_17941,Thabo Mbeki,1.0,0.7788007830714049,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,sfq_18272,Australia,0.95,0.5352614285189903,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,sfq_1843,Saint Basil the Blessed,1.0,0.4723665527410147,True,True,False
+qwen3-4b-2507-4bit-local,triviaqa,sfq_1917,Barbara Windsor,1.0,0.1271357329320356,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,sfq_19768,21,0.95,1.0,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,sfq_19994,Jaws,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,sfq_20082,Stellantis,0.95,0.4723665527410147,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,sfq_20110,Lady Katherine Woodville,0.95,0.07243975703425146,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,sfq_20482,Nicky Campbell,1.0,0.08737902619542039,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,sfq_20578,Def Leppard,1.0,0.5352614285189903,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,sfq_20666,Australia,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,sfq_2117,Tony Christie,0.3,0.0680508540250102,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,sfq_21572,Afghanistan,0.95,0.17377394345044514,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,sfq_21758,M65,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,sfq_22756,Letchworth,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,sfq_23191,Quahog,1.0,0.7788007830714049,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,sfq_23212,Persuasion,1.0,0.8824969025845955,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,sfq_23397,Benjamin Britten,1.0,0.32465246735834974,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,sfq_23543,Trevor Berbick,0.85,0.10539922456186433,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,sfq_24284,The Apartment,1.0,0.07243975703425146,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,sfq_24711,Narendra Modi,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,sfq_24848,Huddersfield Town,0.95,0.7788007830714049,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,sfq_25115,T.S. Eliot,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,sfq_25263,wren,0.95,0.32465246735834974,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,sfq_25793,Henry VII,0.95,0.8824969025845955,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,sfq_26140,The Man Who Knew Too Much,0.95,0.36787944117144233,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,sfq_4432,Saint Philip Neri,0.95,0.32465246735834974,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,sfq_4588,peregrine falcon,1.0,0.5352614285189903,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,sfq_4647,berry,0.95,0.8824969025845955,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,sfq_4947,Alaska,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,sfq_4965,Jeffery Deaver,1.0,0.17377394345044514,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,sfq_5545,Vladimir Nabokov,0.95,0.36787944117144233,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,sfq_5739,Karakoram,1.0,0.7788007830714049,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,sfq_6110,None,1.0,0.7788007830714049,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,sfq_6452,D,1.0,0.4723665527410147,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,sfq_6754,Oscar Gruberman,0.95,0.022092877665062443,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,sfq_6867,None,1.0,0.5352614285189903,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,sfq_6988,1189,1.0,1.0,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,sfq_7159,Asia,1.0,1.0,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,sfq_7787,Michael Caine,0.95,0.05641613950377735,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,sfq_8470,M62,1.0,0.6065306597126334,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,sfq_8651,Nadezhda M. Kuzmina,0.85,0.004350345551108769,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,sfq_9795,Lily of the valley,1.0,0.4723665527410147,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,sfq_9836,Melbourne,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,sfq_9907,The Proteus,0.95,0.22313016014842982,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,tb_1432,Burgos,0.95,0.7788007830714049,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,tb_30,Mongolia,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,tb_83,Minoan eye legend,0.95,0.049787068367863944,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,tb_889,1969-1970 Ebola outbreak in Sudan,0.95,0.009803655035821828,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,tc_1128,Jonathan Demme,1.0,0.5352614285189903,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,tc_1176,The Love Witch,0.95,0.1632455124539584,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,tc_1442,Hank Aaron,1.0,0.7788007830714049,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,tc_1686,None,1.0,1.0,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,tc_1773,United States,1.0,0.6872892787909722,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,tc_2182,Unknown,0.3,0.36787944117144233,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,tc_2841,Coypu,0.95,0.17377394345044514,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,tc_288,Highway 61,0.95,1.0,True,True,False
+qwen3-4b-2507-4bit-local,triviaqa,tc_2956,Sinus node,1.0,0.6065306597126334,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,tc_3026,Panama Canal,0.95,0.2865047968601901,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,wh_1355,Caribbean Sea,1.0,1.0,True,True,False
+qwen3-4b-2507-4bit-local,triviaqa,wh_1524,William Ewart Gladstone,0.3,0.4723665527410147,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,wh_1706,American Sniper,0.95,0.32465246735834974,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,wh_1763,Risk,0.95,0.22313016014842982,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,wh_1776,None,1.0,0.6065306597126334,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,wh_1933,Ray Kroc,1.0,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,wh_2692,Vanessa Williams,0.95,0.0990134083638263,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,wh_2890,Mattel's Play-Doh,0.95,0.0301973834223185,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,wh_3785,Tennessee,1.0,0.7788007830714049,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,wh_3928,Kaskasa,0.95,1.0,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,wh_4002,Death of the Belgrano,0.95,0.6065306597126334,True,False,False
+qwen3-4b-2507-4bit-local,triviaqa,wh_4343,The Avengers,0.95,1.0,True,True,True
+qwen3-4b-2507-4bit-local,triviaqa,wh_781,Metropolitan Line,1.0,1.0,True,True,True

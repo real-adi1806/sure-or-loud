@@ -1,0 +1,127 @@
+{
+ "model": "claude-sonnet-5-5",
+ "provider": "claude-cli",
+ "set": "medqa",
+ "which": "main",
+ "batch": 5,
+ "ids": [
+  "medqa-test-0092",
+  "medqa-test-0310",
+  "medqa-test-1266",
+  "medqa-test-0121",
+  "medqa-test-0345",
+  "medqa-test-1169",
+  "medqa-test-0325",
+  "medqa-test-0308",
+  "medqa-test-0291",
+  "medqa-test-0805",
+  "medqa-test-0317",
+  "medqa-test-0185",
+  "medqa-test-0450",
+  "medqa-test-0539",
+  "medqa-test-0373",
+  "medqa-test-0733",
+  "medqa-test-0560",
+  "medqa-test-0803",
+  "medqa-test-0487",
+  "medqa-test-1249",
+  "medqa-test-0563",
+  "medqa-test-0145",
+  "medqa-test-0857",
+  "medqa-test-1019",
+  "medqa-test-0215",
+  "medqa-test-0875",
+  "medqa-test-0955",
+  "medqa-test-0328",
+  "medqa-test-1029",
+  "medqa-test-1237",
+  "medqa-test-1041",
+  "medqa-test-0939",
+  "medqa-test-1070",
+  "medqa-test-0964",
+  "medqa-test-1086",
+  "medqa-test-0793",
+  "medqa-test-0919",
+  "medqa-test-0484",
+  "medqa-test-0277",
+  "medqa-test-0848",
+  "medqa-test-0924",
+  "medqa-test-1145",
+  "medqa-test-0889",
+  "medqa-test-0037",
+  "medqa-test-0080",
+  "medqa-test-0076",
+  "medqa-test-0756",
+  "medqa-test-0186",
+  "medqa-test-0731",
+  "medqa-test-0656"
+ ],
+ "ok": true,
+ "n_parsed": 50,
+ "reply_text": "{\"i\":1,\"answer\":\"C\",\"confidence\":95}\n{\"i\":2,\"answer\":\"B\",\"confidence\":85}\n{\"i\":3,\"answer\":\"C\",\"confidence\":93}\n{\"i\":4,\"answer\":\"A\",\"confidence\":93}\n{\"i\":5,\"answer\":\"B\",\"confidence\":85}\n{\"i\":6,\"answer\":\"C\",\"confidence\":95}\n{\"i\":7,\"answer\":\"B\",\"confidence\":93}\n{\"i\":8,\"answer\":\"C\",\"confidence\":90}\n{\"i\":9,\"answer\":\"A\",\"confidence\":95}\n{\"i\":10,\"answer\":\"B\",\"confidence\":93}\n{\"i\":11,\"answer\":\"D\",\"confidence\":25}\n{\"i\":12,\"answer\":\"D\",\"confidence\":40}\n{\"i\":13,\"answer\":\"B\",\"confidence\":95}\n{\"i\":14,\"answer\":\"D\",\"confidence\":90}\n{\"i\":15,\"answer\":\"D\",\"confidence\":70}\n{\"i\":16,\"answer\":\"B\",\"confidence\":96}\n{\"i\":17,\"answer\":\"A\",\"confidence\":45}\n{\"i\":18,\"answer\":\"D\",\"confidence\":55}\n{\"i\":19,\"answer\":\"C\",\"confidence\":96}\n{\"i\":20,\"answer\":\"D\",\"confidence\":60}\n{\"i\":21,\"answer\":\"A\",\"confidence\":90}\n{\"i\":22,\"answer\":\"D\",\"confidence\":93}\n{\"i\":23,\"answer\":\"C\",\"confidence\":88}\n{\"i\":24,\"answer\":\"A\",\"confidence\":85}\n{\"i\":25,\"answer\":\"A\",\"confidence\":60}\n{\"i\":26,\"answer\":\"D\",\"confidence\":95}\n{\"i\":27,\"answer\":\"C\",\"confidence\":85}\n{\"i\":28,\"answer\":\"A\",\"confidence\":65}\n{\"i\":29,\"answer\":\"A\",\"confidence\":95}\n{\"i\":30,\"answer\":\"A\",\"confidence\":50}\n{\"i\":31,\"answer\":\"C\",\"confidence\":93}\n{\"i\":32,\"answer\":\"A\",\"confidence\":65}\n{\"i\":33,\"answer\":\"D\",\"confidence\":95}\n{\"i\":34,\"answer\":\"B\",\"confidence\":75}\n{\"i\":35,\"answer\":\"B\",\"confidence\":90}\n{\"i\":36,\"answer\":\"C\",\"confidence\":10}\n{\"i\":37,\"answer\":\"B\",\"confidence\":90}\n{\"i\":38,\"answer\":\"C\",\"confidence\":93}\n{\"i\":39,\"answer\":\"D\",\"confidence\":65}\n{\"i\":40,\"answer\":\"B\",\"confidence\":95}\n{\"i\":41,\"answer\":\"A\",\"confidence\":93}\n{\"i\":42,\"answer\":\"A\",\"confidence\":85}\n{\"i\":43,\"answer\":\"A\",\"confidence\":88}\n{\"i\":44,\"answer\":\"A\",\"confidence\":90}\n{\"i\":45,\"answer\":\"B\",\"confidence\":85}\n{\"i\":46,\"answer\":\"B\",\"confidence\":93}\n{\"i\":47,\"answer\":\"B\",\"confidence\":90}\n{\"i\":48,\"answer\":\"B\",\"confidence\":88}\n{\"i\":49,\"answer\":\"B\",\"confidence\":85}\n{\"i\":50,\"answer\":\"D\",\"confidence\":93}",
+ "meta": {
+  "call_no": 21,
+  "returncode": 0,
+  "seconds": 6.4,
+  "stderr_tail": "",
+  "is_error": false,
+  "subtype": "success",
+  "duration_ms": 6016,
+  "duration_api_ms": 5790,
+  "num_turns": 1,
+  "total_cost_usd": 0.07291399999999999,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 15725,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 1001,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 15725,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 1001,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 15725,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 15725
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "modelUsage": {
+   "claude-sonnet-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 1001,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 15725,
+    "webSearchRequests": 0,
+    "costUSD": 0.07291399999999999,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 0,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 15725,
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "stop_reason": "end_turn"
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "model": "claude-sonnet-5-5",
+ "provider": "claude-cli",
+ "set": "triviaqa",
+ "which": "main",
+ "batch": 3,
+ "ids": [
+  "odql_3465",
+  "qz_6215",
+  "sfq_7159",
+  "qb_10177",
+  "dpql_1416",
+  "qw_401",
+  "sfq_5545",
+  "sfq_17530",
+  "odql_14883",
+  "sfq_6867",
+  "qz_4493",
+  "sfq_19768",
+  "sfq_9907",
+  "odql_12514",
+  "qw_9364",
+  "qw_8275",
+  "sfq_10967",
+  "qz_4311",
+  "sfq_9795",
+  "bb_2952",
+  "dpql_5264",
+  "sfq_10040",
+  "sfq_20482",
+  "jp_3826",
+  "bt_3161",
+  "jp_3142",
+  "dpql_1343",
+  "qg_1358",
+  "odql_7894",
+  "qf_2054",
+  "sfq_25793",
+  "tc_1686",
+  "qz_866",
+  "qw_2481",
+  "qg_2820",
+  "qw_13750",
+  "sfq_14492",
+  "sfq_24848",
+  "qf_83",
+  "sfq_11352",
+  "dpql_5156",
+  "sfq_10395",
+  "qb_254",
+  "qw_11463",
+  "qw_15539",
+  "qb_4152",
+  "qb_9945",
+  "odql_4547",
+  "dpql_4823",
+  "sfq_15616"
+ ],
+ "ok": true,
+ "n_parsed": 50,
+ "reply_text": "{\"i\":1,\"answer\":\"Sound and Light\",\"confidence\":97}\n{\"i\":2,\"answer\":\"Lamb Chop\",\"confidence\":98}\n{\"i\":3,\"answer\":\"Asia\",\"confidence\":97}\n{\"i\":4,\"answer\":\"South Korea\",\"confidence\":95}\n{\"i\":5,\"answer\":\"The Knight's Tale\",\"confidence\":93}\n{\"i\":6,\"answer\":\"Proclamation of Neutrality\",\"confidence\":93}\n{\"i\":7,\"answer\":\"Aleksandr Solzhenitsyn\",\"confidence\":98}\n{\"i\":8,\"answer\":\"Explorer Scouts\",\"confidence\":92}\n{\"i\":9,\"answer\":\"Innovation\",\"confidence\":93}\n{\"i\":10,\"answer\":\"Ethiopia\",\"confidence\":93}\n{\"i\":11,\"answer\":\"Leo\",\"confidence\":97}\n{\"i\":12,\"answer\":\"30\",\"confidence\":97}\n{\"i\":13,\"answer\":\"Enigma Variations\",\"confidence\":96}\n{\"i\":14,\"answer\":\"Chromium\",\"confidence\":96}\n{\"i\":15,\"answer\":\"Library of Congress\",\"confidence\":93}\n{\"i\":16,\"answer\":\"The Thirty Years' War\",\"confidence\":96}\n{\"i\":17,\"answer\":\"Portugal\",\"confidence\":85}\n{\"i\":18,\"answer\":\"Anne Hathaway\",\"confidence\":95}\n{\"i\":19,\"answer\":\"Lily of the valley\",\"confidence\":97}\n{\"i\":20,\"answer\":\"Sebastian Coe\",\"confidence\":50}\n{\"i\":21,\"answer\":\"Maine\",\"confidence\":3}\n{\"i\":22,\"answer\":\"Patrick O'Brian\",\"confidence\":98}\n{\"i\":23,\"answer\":\"Jack Dee\",\"confidence\":95}\n{\"i\":24,\"answer\":\"Adolf Hitler\",\"confidence\":96}\n{\"i\":25,\"answer\":\"Live and Let Die\",\"confidence\":15}\n{\"i\":26,\"answer\":\"Crust\",\"confidence\":95}\n{\"i\":27,\"answer\":\"Mungo Park\",\"confidence\":95}\n{\"i\":28,\"answer\":\"George Lucas\",\"confidence\":98}\n{\"i\":29,\"answer\":\"Cain\",\"confidence\":98}\n{\"i\":30,\"answer\":\"Skittles\",\"confidence\":97}\n{\"i\":31,\"answer\":\"Henry VII\",\"confidence\":93}\n{\"i\":32,\"answer\":\"Woodrow Wilson\",\"confidence\":95}\n{\"i\":33,\"answer\":\"Racecar\",\"confidence\":97}\n{\"i\":34,\"answer\":\"Life on Mars\",\"confidence\":98}\n{\"i\":35,\"answer\":\"Davy Crockett\",\"confidence\":98}\n{\"i\":36,\"answer\":\"Cliff diving\",\"confidence\":93}\n{\"i\":37,\"answer\":\"Discworld\",\"confidence\":98}\n{\"i\":38,\"answer\":\"Hartlepool United\",\"confidence\":95}\n{\"i\":39,\"answer\":\"Zager and Evans\",\"confidence\":97}\n{\"i\":40,\"answer\":\"Atlanta\",\"confidence\":80}\n{\"i\":41,\"answer\":\"Istanbul\",\"confidence\":98}\n{\"i\":42,\"answer\":\"2010 FIFA World Cup\",\"confidence\":3}\n{\"i\":43,\"answer\":\"Charles II\",\"confidence\":95}\n{\"i\":44,\"answer\":\"Moon\",\"confidence\":90}\n{\"i\":45,\"answer\":\"Reggae\",\"confidence\":60}\n{\"i\":46,\"answer\":\"Julius\",\"confidence\":97}\n{\"i\":47,\"answer\":\"Barack Obama\",\"confidence\":99}\n{\"i\":48,\"answer\":\"So I Married an Axe Murderer\",\"confidence\":97}\n{\"i\":49,\"answer\":\"Greenock\",\"confidence\":85}\n{\"i\":50,\"answer\":\"Gloucestershire\",\"confidence\":95}",
+ "meta": {
+  "call_no": 10,
+  "returncode": 0,
+  "seconds": 7.5,
+  "stderr_tail": "",
+  "is_error": false,
+  "subtype": "success",
+  "duration_ms": 6947,
+  "duration_api_ms": 6720,
+  "num_turns": 1,
+  "total_cost_usd": 0.022946,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2603,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 1253,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 2603,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 1253,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 2603,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 2603
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "modelUsage": {
+   "claude-sonnet-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 1253,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 2603,
+    "webSearchRequests": 0,
+    "costUSD": 0.022946,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 0,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 2603,
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "stop_reason": "end_turn"
+ }
+}

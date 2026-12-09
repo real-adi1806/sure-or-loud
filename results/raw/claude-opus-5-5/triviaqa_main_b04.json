@@ -1,0 +1,127 @@
+{
+ "model": "claude-opus-5-5",
+ "provider": "claude-cli",
+ "set": "triviaqa",
+ "which": "main",
+ "batch": 4,
+ "ids": [
+  "sfq_16656",
+  "qw_15462",
+  "bb_121",
+  "wh_4343",
+  "qw_5947",
+  "odql_7470",
+  "bb_7054",
+  "qb_7855",
+  "sfq_14106",
+  "bb_2238",
+  "qw_8593",
+  "qb_7271",
+  "qf_1414",
+  "dpql_2986",
+  "odql_5709",
+  "odql_5923",
+  "qw_5335",
+  "dpql_250",
+  "bb_2858",
+  "sfq_4588",
+  "wh_3928",
+  "sfq_8651",
+  "qw_2557",
+  "bb_418",
+  "dpql_3010",
+  "tc_288",
+  "sfq_21758",
+  "sfq_15984",
+  "sfq_6988",
+  "qb_5601",
+  "tc_3026",
+  "dpql_2098",
+  "qw_8715",
+  "qg_1158",
+  "qg_746",
+  "qw_15164",
+  "qb_8115",
+  "bb_9369",
+  "bb_6033",
+  "qb_8151",
+  "wh_3785",
+  "bb_4900",
+  "sfq_23212",
+  "wh_781",
+  "odql_10952",
+  "sfq_1740",
+  "wh_1776",
+  "sfq_12933",
+  "qg_2134",
+  "sfq_24284"
+ ],
+ "ok": true,
+ "n_parsed": 50,
+ "reply_text": "{\"i\": 1, \"answer\": \"Tunis\", \"confidence\": 97}\n{\"i\": 2, \"answer\": \"Chuck Hagel\", \"confidence\": 97}\n{\"i\": 3, \"answer\": \"Second year\", \"confidence\": 96}\n{\"i\": 4, \"answer\": \"The Avengers\", \"confidence\": 97}\n{\"i\": 5, \"answer\": \"New York Yankees\", \"confidence\": 98}\n{\"i\": 6, \"answer\": \"Independence Day\", \"confidence\": 98}\n{\"i\": 7, \"answer\": \"Women's football\", \"confidence\": 93}\n{\"i\": 8, \"answer\": \"The Last Supper\", \"confidence\": 97}\n{\"i\": 9, \"answer\": \"Potsdam Conference\", \"confidence\": 93}\n{\"i\": 10, \"answer\": \"Basque independence/separatism\", \"confidence\": 93}\n{\"i\": 11, \"answer\": \"Cimarron County, Oklahoma\", \"confidence\": 93}\n{\"i\": 12, \"answer\": \"Sodor\", \"confidence\": 98}\n{\"i\": 13, \"answer\": \"4\", \"confidence\": 97}\n{\"i\": 14, \"answer\": \"1927\", \"confidence\": 93}\n{\"i\": 15, \"answer\": \"Lolita\", \"confidence\": 99}\n{\"i\": 16, \"answer\": \"Fred Gwynne\", \"confidence\": 98}\n{\"i\": 17, \"answer\": \"Charlie Chan\", \"confidence\": 98}\n{\"i\": 18, \"answer\": \"Ladysmith\", \"confidence\": 97}\n{\"i\": 19, \"answer\": \"Insulin\", \"confidence\": 98}\n{\"i\": 20, \"answer\": \"Peregrine falcon\", \"confidence\": 93}\n{\"i\": 21, \"answer\": \"Couscous\", \"confidence\": 98}\n{\"i\": 22, \"answer\": \"Brenda Dean\", \"confidence\": 93}\n{\"i\": 23, \"answer\": \"Dom DeLuise\", \"confidence\": 97}\n{\"i\": 24, \"answer\": \"240\", \"confidence\": 99}\n{\"i\": 25, \"answer\": \"Arsenal\", \"confidence\": 96}\n{\"i\": 26, \"answer\": \"Highway 61\", \"confidence\": 98}\n{\"i\": 27, \"answer\": \"M65\", \"confidence\": 88}\n{\"i\": 28, \"answer\": \"Virginia\", \"confidence\": 98}\n{\"i\": 29, \"answer\": \"1190\", \"confidence\": 97}\n{\"i\": 30, \"answer\": \"Wasps\", \"confidence\": 88}\n{\"i\": 31, \"answer\": \"Great Barrier Reef\", \"confidence\": 90}\n{\"i\": 32, \"answer\": \"League\", \"confidence\": 90}\n{\"i\": 33, \"answer\": \"Aberdeen\", \"confidence\": 98}\n{\"i\": 34, \"answer\": \"Cribbage\", \"confidence\": 97}\n{\"i\": 35, \"answer\": \"NASCAR\", \"confidence\": 97}\n{\"i\": 36, \"answer\": \"Bolivia\", \"confidence\": 99}\n{\"i\": 37, \"answer\": \"Central line\", \"confidence\": 93}\n{\"i\": 38, \"answer\": \"Placebo\", \"confidence\": 99}\n{\"i\": 39, \"answer\": \"Maria\", \"confidence\": 97}\n{\"i\": 40, \"answer\": \"Dr. Jennifer Melfi\", \"confidence\": 98}\n{\"i\": 41, \"answer\": \"Tennessee\", \"confidence\": 98}\n{\"i\": 42, \"answer\": \"Sensurround\", \"confidence\": 96}\n{\"i\": 43, \"answer\": \"Persuasion\", \"confidence\": 95}\n{\"i\": 44, \"answer\": \"Metropolitan line\", \"confidence\": 96}\n{\"i\": 45, \"answer\": \"River Towy\", \"confidence\": 95}\n{\"i\": 46, \"answer\": \"1972\", \"confidence\": 98}\n{\"i\": 47, \"answer\": \"Brixton riots\", \"confidence\": 97}\n{\"i\": 48, \"answer\": \"1941\", \"confidence\": 95}\n{\"i\": 49, \"answer\": \"Erie Canal\", \"confidence\": 99}\n{\"i\": 50, \"answer\": \"Some Like It Hot\", \"confidence\": 99}",
+ "meta": {
+  "call_no": 32,
+  "returncode": 0,
+  "seconds": 14.7,
+  "stderr_tail": "",
+  "is_error": false,
+  "subtype": "success",
+  "duration_ms": 14092,
+  "duration_api_ms": 13878,
+  "num_turns": 1,
+  "total_cost_usd": 0.06085600000000001,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2871,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 1894,
+   "output_tokens_details": {
+    "thinking_tokens": 532
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 2871,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 1894,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 2871,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 2871
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "modelUsage": {
+   "claude-opus-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 1894,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 2871,
+    "webSearchRequests": 0,
+    "costUSD": 0.06085600000000001,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 532,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 2871,
+    "canonicalModel": "claude-opus-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "stop_reason": "end_turn"
+ }
+}

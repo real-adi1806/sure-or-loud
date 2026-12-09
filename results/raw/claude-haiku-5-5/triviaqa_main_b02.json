@@ -1,0 +1,127 @@
+{
+ "model": "claude-haiku-5-5",
+ "provider": "claude-cli",
+ "set": "triviaqa",
+ "which": "main",
+ "batch": 2,
+ "ids": [
+  "sfq_4647",
+  "jp_1527",
+  "sfq_12061",
+  "qb_7496",
+  "qb_6907",
+  "jp_1076",
+  "qg_1070",
+  "qb_3768",
+  "wh_2890",
+  "wh_1933",
+  "qb_6748",
+  "sfq_1843",
+  "qw_3650",
+  "bb_3041",
+  "qw_6753",
+  "tc_1773",
+  "tb_30",
+  "dpql_1548",
+  "bb_1935",
+  "qw_8454",
+  "qz_6778",
+  "odql_4084",
+  "odql_10497",
+  "qb_4470",
+  "sfq_14728",
+  "odql_13686",
+  "odql_14527",
+  "sfq_21572",
+  "bb_8783",
+  "sfq_13836",
+  "qw_3080",
+  "qw_13108",
+  "odql_2828",
+  "sfq_2117",
+  "qb_5458",
+  "sfq_14081",
+  "odql_6029",
+  "odql_6727",
+  "sfq_6452",
+  "odql_12232",
+  "odql_8089",
+  "qw_2153",
+  "sfq_9836",
+  "jp_2006",
+  "odql_1913",
+  "wh_1706",
+  "sfq_15917",
+  "tb_1432",
+  "sfq_4965",
+  "bt_1438"
+ ],
+ "ok": true,
+ "n_parsed": 50,
+ "reply_text": "{\"i\": 1, \"answer\": \"Sloe\", \"confidence\": 95}\n{\"i\": 2, \"answer\": \"Glandular fever (mononucleosis)\", \"confidence\": 90}\n{\"i\": 3, \"answer\": \"Donegal\", \"confidence\": 95}\n{\"i\": 4, \"answer\": \"14\", \"confidence\": 10}\n{\"i\": 5, \"answer\": \"Watch\", \"confidence\": 80}\n{\"i\": 6, \"answer\": \"Florida\", \"confidence\": 30}\n{\"i\": 7, \"answer\": \"Silversmith\", \"confidence\": 90}\n{\"i\": 8, \"answer\": \"Rugby union\", \"confidence\": 95}\n{\"i\": 9, \"answer\": \"Teletubbies\", \"confidence\": 75}\n{\"i\": 10, \"answer\": \"Ray Kroc\", \"confidence\": 95}\n{\"i\": 11, \"answer\": \"Leeds\", \"confidence\": 90}\n{\"i\": 12, \"answer\": \"Basil the Blessed (St Basil)\", \"confidence\": 90}\n{\"i\": 13, \"answer\": \"Tom Cruise\", \"confidence\": 95}\n{\"i\": 14, \"answer\": \"Pico\", \"confidence\": 95}\n{\"i\": 15, \"answer\": \"Jason Bourne\", \"confidence\": 95}\n{\"i\": 16, \"answer\": \"United States\", \"confidence\": 85}\n{\"i\": 17, \"answer\": \"Mongolia\", \"confidence\": 97}\n{\"i\": 18, \"answer\": \"Quelch\", \"confidence\": 92}\n{\"i\": 19, \"answer\": \"Scotland\", \"confidence\": 90}\n{\"i\": 20, \"answer\": \"Oklahoma\", \"confidence\": 95}\n{\"i\": 21, \"answer\": \"Salvador Dal\u00ed\", \"confidence\": 95}\n{\"i\": 22, \"answer\": \"Wuthering Heights\", \"confidence\": 97}\n{\"i\": 23, \"answer\": \"Lord Melbourne\", \"confidence\": 90}\n{\"i\": 24, \"answer\": \"Hazel\", \"confidence\": 95}\n{\"i\": 25, \"answer\": \"Adrian Boult\", \"confidence\": 90}\n{\"i\": 26, \"answer\": \"Dombey and Son\", \"confidence\": 97}\n{\"i\": 27, \"answer\": \"Scree\", \"confidence\": 15}\n{\"i\": 28, \"answer\": \"Bangladesh\", \"confidence\": 95}\n{\"i\": 29, \"answer\": \"Josie Long\", \"confidence\": 10}\n{\"i\": 30, \"answer\": \"Flageolet\", \"confidence\": 90}\n{\"i\": 31, \"answer\": \"Myanmar (Burma)\", \"confidence\": 95}\n{\"i\": 32, \"answer\": \"The Labyrinth\", \"confidence\": 97}\n{\"i\": 33, \"answer\": \"The Rape of the Sabine Women\", \"confidence\": 95}\n{\"i\": 34, \"answer\": \"Slim Whitman\", \"confidence\": 92}\n{\"i\": 35, \"answer\": \"Sikhism\", \"confidence\": 98}\n{\"i\": 36, \"answer\": \"1993\", \"confidence\": 90}\n{\"i\": 37, \"answer\": \"Madama Butterfly (Cio-Cio-San)\", \"confidence\": 95}\n{\"i\": 38, \"answer\": \"South Africa\", \"confidence\": 95}\n{\"i\": 39, \"answer\": \"Y\", \"confidence\": 20}\n{\"i\": 40, \"answer\": \"Venezuela\", \"confidence\": 95}\n{\"i\": 41, \"answer\": \"Ellice Islands\", \"confidence\": 92}\n{\"i\": 42, \"answer\": \"Mandible\", \"confidence\": 85}\n{\"i\": 43, \"answer\": \"Melbourne\", \"confidence\": 98}\n{\"i\": 44, \"answer\": \"Dreamt\", \"confidence\": 85}\n{\"i\": 45, \"answer\": \"Guy\", \"confidence\": 85}\n{\"i\": 46, \"answer\": \"Jarhead\", \"confidence\": 98}\n{\"i\": 47, \"answer\": \"Samoa\", \"confidence\": 97}\n{\"i\": 48, \"answer\": \"Toledo\", \"confidence\": 95}\n{\"i\": 49, \"answer\": \"Jeffery Deaver\", \"confidence\": 97}\n{\"i\": 50, \"answer\": \"Reading\", \"confidence\": 5}",
+ "meta": {
+  "call_no": 4,
+  "returncode": 0,
+  "seconds": 16.9,
+  "stderr_tail": "",
+  "is_error": false,
+  "subtype": "success",
+  "duration_ms": 16567,
+  "duration_api_ms": 16316,
+  "num_turns": 1,
+  "total_cost_usd": 0.002469,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2834,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 3804,
+   "output_tokens_details": {
+    "thinking_tokens": 2412
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 2834,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 3804,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 2834,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 2834
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "modelUsage": {
+   "claude-haiku-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 3804,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 2834,
+    "webSearchRequests": 0,
+    "costUSD": 0.002469,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 2412,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 2834,
+    "canonicalModel": "claude-haiku-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "stop_reason": "end_turn"
+ }
+}
